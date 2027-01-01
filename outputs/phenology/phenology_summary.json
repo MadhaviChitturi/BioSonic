@@ -1,0 +1,140 @@
+{
+  "duration_seconds": 39285.097,
+  "candidates": 2545,
+  "annotated_calls": 2926,
+  "rule": {
+    "high_ratio": 1.5,
+    "low_ratio": 0.5
+  },
+  "mean_candidates_per_hour": 233.2182099486734,
+  "mean_annotated_per_hour": 268.13221308833727,
+  "last_bin_of_hourly": {
+    "length_seconds": 3285.0970000000016,
+    "candidates": 584,
+    "annotated_calls": 1162,
+    "candidates_per_annotated_call": 0.5025817555938038
+  },
+  "earlier_candidates_per_annotated_call": 1.1116780045351473,
+  "merging": {
+    "before_final_bin": {
+      "share_of_calls_inside_an_interval": 0.8781179138321995,
+      "intervals_holding_two_or_more_calls": 0.062213156552779196,
+      "mean_calls_per_interval_holding_a_call": 1.099361249112846
+    },
+    "final_bin": {
+      "share_of_calls_inside_an_interval": 0.9561101549053356,
+      "intervals_holding_two_or_more_calls": 0.3150684931506849,
+      "mean_calls_per_interval_holding_a_call": 2.124282982791587
+    }
+  },
+  "spearman_with_noise": {
+    "candidates_per_hour": -0.49563068015503625,
+    "annotated_per_hour": -0.5459652192962453,
+    "candidates_per_annotated_call": 0.5076250235359699
+  },
+  "uncertain_share": 0.9324165029469548,
+  "high_periods": {
+    "5": [
+      3.667,
+      5.75,
+      6.583,
+      7.5,
+      8.667,
+      8.75,
+      8.833,
+      8.917,
+      9.083,
+      9.333,
+      9.75,
+      9.833,
+      9.917,
+      10.0,
+      10.083,
+      10.25,
+      10.333,
+      10.417,
+      10.5,
+      10.583,
+      10.667,
+      10.75,
+      10.833
+    ],
+    "10": [
+      7.5,
+      8.667,
+      8.833,
+      9.333,
+      9.833,
+      10.0,
+      10.333,
+      10.5,
+      10.667,
+      10.833
+    ],
+    "30": [
+      8.5,
+      10.0,
+      10.5
+    ]
+  },
+  "low_periods": {
+    "5": [
+      0.0,
+      0.083,
+      0.167,
+      0.417,
+      0.5,
+      0.583,
+      0.667,
+      0.833,
+      0.917,
+      1.0,
+      1.167,
+      1.333,
+      1.583,
+      1.833,
+      1.917,
+      2.0,
+      2.083,
+      2.167,
+      2.25,
+      2.333,
+      2.5,
+      2.583,
+      2.667,
+      2.75,
+      3.583,
+      6.0,
+      6.083,
+      6.167,
+      7.333,
+      7.917
+    ],
+    "10": [
+      0.0,
+      0.167,
+      0.333,
+      0.5,
+      0.667,
+      0.833,
+      1.0,
+      1.167,
+      1.5,
+      1.833,
+      2.0,
+      2.167,
+      2.333,
+      2.5,
+      2.667,
+      6.0
+    ],
+    "30": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5
+    ]
+  }
+}

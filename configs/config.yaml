@@ -135,6 +135,16 @@ taxonomy:  # Phase 7
   version: eBird v2026 (October 2026)
   older_copy: .venv-nighthawk/env/Lib/site-packages/nighthawk/taxonomy/ebird_taxonomy.csv  # only to follow codes that have gone
 
+phenology:  # Phase 8
+  bin_minutes: [5, 10, 30]
+  main_bin_minutes: 10  # used for the threshold and noise comparisons
+  species_bin_minutes: 30
+  top_species: 5
+  high_ratio: 1.5  # "high": rate at least this many times the whole-night rate
+  low_ratio: 0.5  # "low": rate at most this many times the whole-night rate
+  compare_thresholds: [0.89, 0.999]  # 0.1 below the chosen 0.99; 0.1 above is over 1, so 0.999 is used
+  local_start: "19:31:02"  # estimate: published start corrected by 4 hours, see docs/data_notes.md
+
 classifier_trial:  # Phase 6a
   known_birds:  # Wikimedia Commons, CC BY-SA 3.0, recordist Jonathon Jongsma; in data/raw/known_birds
     - {file: norcar_XC112830.mp3, label: norcar, sha1: e18c2ed1635d7fb3313c08de5bc352814d389adc}

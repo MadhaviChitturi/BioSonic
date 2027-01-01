@@ -1,6 +1,8 @@
 # Night-long detection: Unit 01, threshold 0.5
 
-Produced by `scripts/05_detect.py`; files are in `outputs/detection/`. Settings: `detection_config_used.yaml`. The threshold is the initial value and is reviewed in Phase 5b.
+**These are the first results, at the initial threshold.** Phase 5b changed the setting to 0.99 and regenerated the candidate files; see `docs/detection_review.md` for current scores.
+
+Produced by `scripts/05_detect.py`. The summary files quoted here are kept in `outputs/detection/threshold_0.5/`.
 
 ## Method
 

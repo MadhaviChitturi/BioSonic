@@ -1,0 +1,83 @@
+seed: 42
+paths:
+  audio: ~/Downloads/BirdVox-full-night_flac-audio_unit01.flac
+  annotations: data/raw/BirdVox-full-night_csv-annotations_unit01.csv
+  raw_dir: data/raw
+  processed_dir: data/processed
+  models_dir: models
+  outputs_dir: outputs
+audio:
+  sample_rate: 24000
+  mono: true
+  clip_seconds: 1.0
+features:
+  n_mels: 128
+  n_fft: 1024
+  hop_length: 256
+  mel_power: 1
+  pcen:
+    input_scale: 2147483648
+    gain: 0.98
+    bias: 2.0
+    power: 0.5
+    time_constant: 0.4
+    eps: 1.0e-06
+clips:
+  background_min_distance_seconds: 2.0
+  background_ratio: 1.0
+split:
+  block_seconds: 600
+  boundary_guard_seconds: 2.0
+  shares:
+    train: 0.7
+    val: 0.15
+    test: 0.15
+  max_block_share: 0.5
+  candidates: 20000
+inference:
+  hop_seconds: 0.5
+  threshold: 0.5
+  merge_gap_seconds: 0.0
+  match_tolerances_seconds:
+  - 0.5
+  - 0.25
+  - 1.0
+  windows_per_chunk: 240
+  workers: 3
+exploration:
+  activity_bin_seconds: 600
+  examples_per_type: 6
+  example_seconds: 1.0
+  background_min_distance_seconds: 2.0
+  level_chunk_seconds: 60.0
+  same_frequency_hz: 50
+  max_interval_seconds: 900
+  null_repeats: 200
+  pop_max_delay_seconds: 65
+model:
+  conv_channels:
+  - 16
+  - 32
+  - 64
+  - 64
+  pools:
+  - - 2
+    - 2
+  - - 2
+    - 2
+  - - 2
+    - 1
+  - - 2
+    - 1
+  gru_hidden: 64
+  dropout: 0.3
+training:
+  epochs: 15
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  overfit_clips: 32
+  overfit_steps: 100
+  max_minutes: 60
+evaluation:
+  error_examples: 12

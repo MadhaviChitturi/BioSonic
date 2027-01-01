@@ -1,13 +1,13 @@
 {
   "windows": 78569,
-  "windows_at_or_above_threshold": 12003,
-  "threshold": 0.5,
-  "intervals": 5568,
+  "windows_at_or_above_threshold": 5002,
+  "threshold": 0.99,
+  "intervals": 2545,
   "duration_seconds": {
     "median": 1.5,
-    "mean": 1.6628951149425288,
-    "p90": 2.5,
-    "max": 44.0
+    "mean": 1.4827111984282908,
+    "p90": 2.0,
+    "max": 21.5
   },
-  "intervals_of_one_window": 2339
+  "intervals_of_one_window": 881
 }

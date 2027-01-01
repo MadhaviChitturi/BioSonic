@@ -1,0 +1,41 @@
+review_id,likely_cause,seen_in_spectrogram
+clip_30,insects,regular groups of pulses at 3-7 kHz
+clip_29,insects,regular groups of pulses at 3-7 kHz
+clip_55,insects,regular groups of pulses at 3-7 kHz
+clip_49,insects,regular groups of pulses at 3-7 kHz
+clip_26,insects,regular pulses at 2-7 kHz
+clip_02,insects,regular pulses at 2-7 kHz
+clip_07,insects,regular pulses at 2-7 kHz
+clip_21,insects,regular pulses at 2-7 kHz
+clip_12,insects,faint repeated tones near 6.5 kHz
+clip_34,insects,faint repeated tones near 6 kHz
+clip_06,insects,faint repeated tones near 6 kHz
+clip_11,noise burst,short broadband burst
+clip_25,noise burst,short broadband burst
+clip_41,nothing clear,no clear sound in the middle second
+clip_53,nothing clear,no clear sound in the middle second
+clip_52,nothing clear,no clear sound in the middle second
+clip_20,nothing clear,no clear sound in the middle second
+clip_05,nothing clear,no clear sound in the middle second
+clip_56,nothing clear,no clear sound in the middle second
+clip_03,nothing clear,no clear sound in the middle second
+clip_51,insects,annotated call lies among insect pulses
+clip_44,low-pitched call,strong sound near 1.5 kHz
+clip_15,low-pitched call,faint tone near 2.7 kHz
+clip_24,low-pitched call,faint tone near 1.3 kHz
+clip_27,low-pitched call,short tone near 1.2 kHz
+clip_09,low-pitched call,faint tone near 3 kHz
+clip_35,other,strong sweeps above 10 kHz
+clip_08,faint call,barely visible or not visible
+clip_43,faint call,barely visible or not visible
+clip_16,faint call,barely visible or not visible
+clip_22,faint call,barely visible or not visible
+clip_36,faint call,barely visible or not visible
+clip_01,faint call,barely visible or not visible
+clip_59,faint call,barely visible or not visible
+clip_45,faint call,barely visible; a click follows outside the middle second
+clip_60,faint call,barely visible or not visible
+clip_31,faint call,barely visible or not visible
+clip_54,faint call,barely visible or not visible
+clip_39,faint call,barely visible or not visible
+clip_32,faint call,barely visible or not visible

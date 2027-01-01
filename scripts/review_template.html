@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioSonic listening review</title>
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; background: #f4f5f3; color: #1d2420; }
+main, .bar > div { max-width: 820px; margin: auto; padding: 0 16px; }
+.bar { position: sticky; top: 0; z-index: 1; background: #fff; border-bottom: 1px solid #cfd5d0; }
+.bar > div { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding-block: 10px; }
+#progress { font-weight: 600; margin-right: auto; }
+button { font: inherit; padding: 8px 14px; border: 0; border-radius: 6px; background: #1f5d45; color: #fff; cursor: pointer; }
+section { background: #fff; border: 1px solid #cfd5d0; border-radius: 8px; padding: 16px; margin: 16px 0; }
+section.done { border-left: 6px solid #1f5d45; }
+h1 { font-size: 24px; } h2 { font-size: 17px; margin: 0 0 8px; }
+img, audio { display: block; width: 100%; } audio { margin: 8px 0; }
+fieldset { border: 0; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+fieldset label { border: 1px solid #8b958e; border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+fieldset label:has(:checked) { background: #dcebe3; border-color: #1f5d45; }
+.notes { display: block; } .notes input { font: inherit; width: 100%; box-sizing: border-box; padding: 6px 8px; }
+</style>
+</head>
+<body>
+<div class="bar"><div>
+  <span id="progress" aria-live="polite"></span>
+  <label><input type="checkbox" id="slow"> Half speed (lower pitch)</label>
+  <button id="download">Download answers</button>
+</div></div>
+<main>
+<h1>Listening review</h1>
+<p>Use headphones. For each clip, judge <strong>only the sound in the middle second</strong>, between the two dashed lines.
+Flight calls are very short, high "tseep" or "zip" sounds, often under a tenth of a second. Replay as often as you like.
+Choose "Unsure" when you cannot tell; that is a useful answer.</p>
+<p>Volume was adjusted for each clip, so loudness says nothing about distance. Answers are kept in this browser until you download them.</p>
+<div id="clips"></div>
+</main>
+<script>
+const PACK = "__PACK__", IDS = __IDS__;
+const CHOICES = [["bird_call", "Bird call"], ["not_bird", "Not a bird"], ["unsure", "Unsure"]];
+const STORE = "biosonic-review-" + PACK;
+let answers = {};
+try { answers = JSON.parse(localStorage.getItem(STORE)) || {}; } catch (e) {}
+const slow = document.getElementById("slow");
+
+function save(id, field, value) {
+  answers[id] = { ...answers[id], [field]: value };
+  try { localStorage.setItem(STORE, JSON.stringify(answers)); } catch (e) {}
+  update();
+}
+function answered() { return IDS.filter(id => answers[id]?.answer).length; }
+function update() {
+  document.getElementById("progress").textContent = `${answered()} of ${IDS.length} answered`;
+  for (const id of IDS) document.getElementById(id).classList.toggle("done", !!answers[id]?.answer);
+}
+function setSpeed(audio) { audio.preservesPitch = false; audio.playbackRate = slow.checked ? 0.5 : 1; }
+
+IDS.forEach((id, i) => {
+  const card = document.createElement("section");
+  card.id = id;
+  card.innerHTML = `<h2>Clip ${i + 1}</h2>
+    <img src="spectrograms/${id}.jpg" alt="Spectrogram of clip ${i + 1}" width="1000" height="320">
+    <audio controls preload="metadata" src="audio/${id}.wav"></audio>
+    <fieldset aria-label="Answer for clip ${i + 1}">${CHOICES.map(([value, text]) =>
+      `<label><input type="radio" name="${id}" value="${value}"> ${text}</label>`).join("")}</fieldset>
+    <label class="notes">Notes (optional)<input type="text"></label>`;
+  const audio = card.querySelector("audio"), notes = card.querySelector(".notes input");
+  audio.addEventListener("play", () => {
+    setSpeed(audio);
+    document.querySelectorAll("audio").forEach(other => { if (other !== audio) other.pause(); });
+  });
+  card.querySelectorAll("[type=radio]").forEach(radio => {
+    radio.checked = answers[id]?.answer === radio.value;
+    radio.addEventListener("change", () => save(id, "answer", radio.value));
+  });
+  notes.value = answers[id]?.notes || "";
+  notes.addEventListener("input", () => save(id, "notes", notes.value));
+  document.getElementById("clips").append(card);
+});
+slow.addEventListener("change", () => document.querySelectorAll("audio").forEach(setSpeed));
+
+function answersCsv() {
+  const quote = text => `"${String(text).replaceAll('"', '""')}"`;
+  const rows = IDS.map(id => [PACK, id, answers[id]?.answer || "", quote(answers[id]?.notes || "")].join(","));
+  return ["pack_id,review_id,answer,notes", ...rows].join("\r\n") + "\r\n";
+}
+document.getElementById("download").addEventListener("click", () => {
+  const left = IDS.length - answered();
+  if (left && !confirm(`${left} clips have no answer yet. Download anyway?`)) return;
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([answersCsv()], { type: "text/csv" }));
+  link.download = "review_answers.csv";
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+});
+update();
+</script>
+</body>
+</html>

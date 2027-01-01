@@ -1,0 +1,8 @@
+category,likely_cause,bird_call,not_bird,unsure
+false_positive,insects,9,0,2
+false_positive,noise burst,0,2,0
+false_positive,nothing clear,2,3,2
+missed,faint call,3,6,4
+missed,insects,1,0,0
+missed,low-pitched call,0,3,2
+missed,other,0,1,0

@@ -1,0 +1,61 @@
+pack_id,review_id,category,event_seconds,probability,candidate_id,answer,notes,likely_cause,seen_in_spectrogram
+b72754fc,clip_01,missed,24903.335,0.119461,,bird_call,,faint call,barely visible or not visible
+b72754fc,clip_02,false_positive,8456.5,0.994398,unit01_c01800,bird_call,,insects,regular pulses at 2-7 kHz
+b72754fc,clip_03,false_positive,32372.0,0.888866,unit01_c04549,unsure,,nothing clear,no clear sound in the middle second
+b72754fc,clip_04,matched,33762.0,0.999878,unit01_c04741,bird_call,,,
+b72754fc,clip_05,false_positive,28623.0,0.812863,unit01_c04069,not_bird,,nothing clear,no clear sound in the middle second
+b72754fc,clip_06,false_positive,13061.5,0.964471,unit01_c02405,unsure,,insects,faint repeated tones near 6 kHz
+b72754fc,clip_07,false_positive,8500.5,0.678085,unit01_c01811,bird_call,,insects,regular pulses at 2-7 kHz
+b72754fc,clip_08,missed,16502.5,0.0982349,,unsure,,faint call,barely visible or not visible
+b72754fc,clip_09,missed,33623.933,0.113525,,not_bird,,low-pitched call,faint tone near 3 kHz
+b72754fc,clip_10,matched,9898.0,0.999699,unit01_c02032,bird_call,,,
+b72754fc,clip_11,false_positive,16692.0,0.812915,unit01_c02790,not_bird,,noise burst,short broadband burst
+b72754fc,clip_12,false_positive,12758.0,0.623461,unit01_c02377,unsure,,insects,faint repeated tones near 6.5 kHz
+b72754fc,clip_13,matched,24636.5,0.999609,unit01_c03600,bird_call,,,
+b72754fc,clip_14,matched,24926.5,0.840023,unit01_c03625,not_bird,,,
+b72754fc,clip_15,missed,21786.469,0.0660493,,not_bird,,low-pitched call,faint tone near 2.7 kHz
+b72754fc,clip_16,missed,19036.13,0.0605477,,bird_call,,faint call,barely visible or not visible
+b72754fc,clip_17,matched,19874.0,0.997097,unit01_c03112,unsure,,,
+b72754fc,clip_18,matched,28780.5,0.998063,unit01_c04083,unsure,,,
+b72754fc,clip_19,matched,32787.5,0.999199,unit01_c04602,bird_call,,,
+b72754fc,clip_20,false_positive,21776.5,0.978584,unit01_c03313,bird_call,,nothing clear,no clear sound in the middle second
+b72754fc,clip_21,false_positive,8952.0,0.844873,unit01_c01916,bird_call,,insects,regular pulses at 2-7 kHz
+b72754fc,clip_22,missed,19869.948,0.0165559,,unsure,,faint call,barely visible or not visible
+b72754fc,clip_23,matched,24632.5,0.999924,unit01_c03599,bird_call,,,
+b72754fc,clip_24,missed,32974.813,0.0246321,,not_bird,,low-pitched call,faint tone near 1.3 kHz
+b72754fc,clip_25,false_positive,32330.0,0.997419,unit01_c04544,not_bird,,noise burst,short broadband burst
+b72754fc,clip_26,false_positive,8443.0,0.932706,unit01_c01799,bird_call,,insects,regular pulses at 2-7 kHz
+b72754fc,clip_27,missed,33723.688,0.320131,,unsure,,low-pitched call,short tone near 1.2 kHz
+b72754fc,clip_28,matched,16274.0,0.888583,unit01_c02733,not_bird,,,
+b72754fc,clip_29,false_positive,1826.0,0.893455,unit01_c00462,bird_call,,insects,regular groups of pulses at 3-7 kHz
+b72754fc,clip_30,false_positive,1800.5,0.807173,unit01_c00456,bird_call,,insects,regular groups of pulses at 3-7 kHz
+b72754fc,clip_31,missed,28412.948,0.00917439,,not_bird,,faint call,barely visible or not visible
+b72754fc,clip_32,missed,34080.432,0.275755,,not_bird,,faint call,barely visible or not visible
+b72754fc,clip_33,matched,28377.5,0.999509,unit01_c04050,unsure,,,
+b72754fc,clip_34,false_positive,12887.5,0.779562,unit01_c02388,bird_call,,insects,faint repeated tones near 6 kHz
+b72754fc,clip_35,missed,14334.207,0.00231141,,not_bird,insects,other,strong sweeps above 10 kHz
+b72754fc,clip_36,missed,24690.06,0.200325,,not_bird,,faint call,barely visible or not visible
+b72754fc,clip_37,matched,33926.0,0.99887,unit01_c04771,bird_call,,,
+b72754fc,clip_38,matched,32239.5,0.997554,unit01_c04530,unsure,,,
+b72754fc,clip_39,missed,33894.068,0.0250141,,unsure,,faint call,barely visible or not visible
+b72754fc,clip_40,matched,19175.0,0.999471,unit01_c03029,bird_call,,,
+b72754fc,clip_41,false_positive,16232.0,0.994181,unit01_c02728,bird_call,,nothing clear,no clear sound in the middle second
+b72754fc,clip_42,matched,2229.5,0.998901,unit01_c00568,bird_call,,,
+b72754fc,clip_43,missed,19015.656,0.00882262,,not_bird,,faint call,barely visible or not visible
+b72754fc,clip_44,missed,14024.321,0.0976831,,unsure,,low-pitched call,strong sound near 1.5 kHz
+b72754fc,clip_45,missed,25099.279,0.441703,,not_bird,,faint call,barely visible; a click follows outside the middle second
+b72754fc,clip_46,matched,13800.0,0.999884,unit01_c02493,bird_call,,,
+b72754fc,clip_47,matched,28432.0,0.999938,unit01_c04053,unsure,,,
+b72754fc,clip_48,matched,32233.5,0.999875,unit01_c04529,unsure,,,
+b72754fc,clip_49,false_positive,2116.0,0.582052,unit01_c00537,bird_call,,insects,regular groups of pulses at 3-7 kHz
+b72754fc,clip_50,matched,33873.0,0.999906,unit01_c04762,bird_call,,,
+b72754fc,clip_51,missed,8579.618,0.129746,,bird_call,,insects,annotated call lies among insect pulses
+b72754fc,clip_52,false_positive,20119.5,0.960754,unit01_c03136,unsure,,nothing clear,no clear sound in the middle second
+b72754fc,clip_53,false_positive,19953.0,0.532667,unit01_c03118,not_bird,,nothing clear,no clear sound in the middle second
+b72754fc,clip_54,missed,32247.369,0.0289022,,not_bird,,faint call,barely visible or not visible
+b72754fc,clip_55,false_positive,1842.5,0.994816,unit01_c00466,bird_call,,insects,regular groups of pulses at 3-7 kHz
+b72754fc,clip_56,false_positive,32094.5,0.643402,unit01_c04504,not_bird,,nothing clear,no clear sound in the middle second
+b72754fc,clip_57,matched,33878.5,0.994416,unit01_c04764,bird_call,,,
+b72754fc,clip_58,matched,32218.0,0.999923,unit01_c04525,bird_call,,,
+b72754fc,clip_59,missed,25090.433,0.00245592,,bird_call,,faint call,barely visible or not visible
+b72754fc,clip_60,missed,28233.058,0.0447756,,unsure,,faint call,barely visible or not visible

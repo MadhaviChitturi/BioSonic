@@ -1,0 +1,25 @@
+{
+  "checkpoint_sha256": "96b3384fdb463edceb108ae7161866735def30d3ceb493ec822604018d59e7d1",
+  "recording_frames": 942842328,
+  "windows": 78569,
+  "audio": {
+    "sample_rate": 24000,
+    "mono": true,
+    "clip_seconds": 1.0
+  },
+  "hop_seconds": 0.5,
+  "features": {
+    "n_mels": 128,
+    "n_fft": 1024,
+    "hop_length": 256,
+    "mel_power": 1,
+    "pcen": {
+      "input_scale": 2147483648,
+      "gain": 0.98,
+      "bias": 2.0,
+      "power": 0.5,
+      "time_constant": 0.4,
+      "eps": 1e-06
+    }
+  }
+}

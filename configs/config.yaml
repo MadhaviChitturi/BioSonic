@@ -44,6 +44,10 @@ split:
 inference:
   hop_seconds: 0.5
   threshold: 0.5  # initial value; reviewed in Phase 5b
+  merge_gap_seconds: 0.0  # windows are merged if they overlap, touch, or are at most this far apart
+  match_tolerances_seconds: [0.5, 0.25, 1.0]  # interval peak to annotated time; the first is primary
+  windows_per_chunk: 240  # audio read at a time: 120 s at a 0.5 s hop
+  workers: 3  # processes computing features
 
 exploration:
   activity_bin_seconds: 600

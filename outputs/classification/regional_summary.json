@@ -1,0 +1,30 @@
+{
+  "candidates": 2545,
+  "uncertain": 2373,
+  "uncertain_share": 0.9324165029469548,
+  "species_in_view": 189,
+  "unmatched_names": [],
+  "groups": {
+    "uncertain": 2373,
+    "other": 113,
+    "thrush": 54,
+    "sparrow": 5
+  },
+  "most_common_predicted": {
+    "Gray-cheeked Thrush": 36,
+    "Great Crested Flycatcher": 22,
+    "Blue Jay": 19,
+    "Swainson's Thrush": 17,
+    "Horned Lark": 13,
+    "Purple Martin": 12,
+    "Black-bellied Plover": 10,
+    "Green-winged Teal": 9,
+    "Tufted Titmouse": 5,
+    "Dunlin": 4,
+    "Osprey": 2,
+    "White-crowned Sparrow": 2,
+    "Eastern Kingbird": 2,
+    "White-throated Sparrow": 2,
+    "Common Nighthawk": 2
+  }
+}

@@ -1,0 +1,191 @@
+code,name,family,september_frequency,group,in_model
+blujay,Blue Jay,Corvidae,0.7822831538616705,other,True
+bkcchi,Black-capped Chickadee,Paridae,0.6114738956613901,other,True
+amegfi,American Goldfinch,Fringillidae,0.5594037341926219,other,True
+amecro,American Crow,Corvidae,0.5439502367260419,other,True
+grycat,Gray Catbird,Mimidae,0.5187185798557216,other,True
+norcar,Northern Cardinal,Cardinalidae,0.46035762954289033,other,True
+dowwoo,Downy Woodpecker,Picidae,0.43864747292557005,other,True
+whbnut,White-breasted Nuthatch,Sittidae,0.3939280047078533,other,True
+amerob,American Robin,Turdidae,0.39122705367362987,thrush,True
+rebwoo,Red-bellied Woodpecker,Picidae,0.37587610603781324,other,True
+moudov,Mourning Dove,Columbidae,0.35149920928236866,other,True
+sonspa,Song Sparrow,Passerellidae,0.35146501418168147,sparrow,True
+tuftit,Tufted Titmouse,Paridae,0.3307121738965435,other,True
+cangoo,Canada Goose,Anatidae,0.325652169325447,other,True
+eursta,European Starling,Sturnidae,0.3134124333891757,other,True
+norfli,Northern Flicker,Picidae,0.28797564721870833,other,True
+comyel,Common Yellowthroat,Parulidae,0.25658997071010975,warbler,True
+cedwax,Cedar Waxwing,Bombycillidae,0.2510855084994359,other,True
+haiwoo,Hairy Woodpecker,Picidae,0.2471879378030018,other,True
+carwre,Carolina Wren,Troglodytidae,0.21901603974836745,other,True
+ribgul,Ring-billed Gull,Laridae,0.21775103572429824,other,True
+easpho,Eastern Phoebe,Tyrannidae,0.21652021950835926,other,True
+reevir1,Red-eyed Vireo,Vireonidae,0.1888269743751923,other,True
+belkin1,Belted Kingfisher,Alcedinidae,0.18017712035967043,other,True
+mallar3,Mallard,Anatidae,0.1784334590344969,other,True
+magwar,Magnolia Warbler,Parulidae,0.17740777714793668,warbler,True
+turvul,Turkey Vulture,Cathartidae,0.16574925385825157,other,True
+grbher3,Great Blue Heron,Ardeidae,0.1575780612533762,other,True
+pilwoo,Pileated Woodpecker,Picidae,0.15487707974973505,other,True
+houfin,House Finch,Fringillidae,0.15063763480118977,other,True
+comgra,Common Grackle,Icteridae,0.1280385633936203,other,True
+robgro,Rose-breasted Grosbeak,Cardinalidae,0.12202130005470273,other,True
+hergul,American Herring Gull,Laridae,0.12198706168074121,other,True
+btnwar,Black-throated Green Warbler,Parulidae,0.11627748411569627,warbler,True
+rewbla,Red-winged Blackbird,Icteridae,0.11583301348422169,other,True
+doccor,Double-crested Cormorant,Phalacrocoracidae,0.11576462613764574,other,True
+rethaw,Red-tailed Hawk,Accipitridae,0.113473965937297,other,True
+yebsap,Yellow-bellied Sapsucker,Picidae,0.11343975826865875,other,True
+eawpew,Eastern Wood-Pewee,Tyrannidae,0.10831140088208144,other,True
+daejun,Dark-eyed Junco,Passerellidae,0.10342231215768061,sparrow,True
+wooduc,Wood Duck,Anatidae,0.10311462910868748,other,True
+chispa,Chipping Sparrow,Passerellidae,0.10184964288351737,sparrow,True
+rebnut,Red-breasted Nuthatch,Sittidae,0.10072136517829669,other,True
+swaspa,Swamp Sparrow,Passerellidae,0.09049882433587474,sparrow,True
+rthhum,Ruby-throated Hummingbird,Trochilidae,0.08957568829019796,other,True
+yerwar,Yellow-rumped Warbler,Parulidae,0.0892679963280796,warbler,True
+rocpig,Rock Pigeon,Columbidae,0.08772947662826079,other,True
+houwre,Northern House Wren,Troglodytidae,0.08745597985572157,other,True
+eastow,Eastern Towhee,Passerellidae,0.08448151798693972,sparrow,True
+comrav,Common Raven,Corvidae,0.08352422043488666,other,True
+grnher,Green Heron,Ardeidae,0.08225923421655441,other,True
+swathr,Swainson's Thrush,Turdidae,0.07819070469417758,thrush,True
+gbbgul,Great Black-backed Gull,Laridae,0.07169477006393381,other,True
+houspa,House Sparrow,Passeridae,0.07104514819993846,other,True
+purfin,Purple Finch,Fringillidae,0.07070327092550172,other,True
+amered,American Redstart,Parulidae,0.06995109388697049,warbler,True
+tenwar,Tennessee Warbler,Parulidae,0.06981434735204622,warbler,True
+killde,Killdeer,Charadriidae,0.06923312884201169,other,True
+scatan,Scarlet Tanager,Cardinalidae,0.0676604500256419,other,True
+whtspa,White-throated Sparrow,Passerellidae,0.06386543774146125,sparrow,True
+warvir,Eastern Warbling Vireo,Vireonidae,0.0636261155424117,other,True
+naswar,Nashville Warbler,Parulidae,0.06119868211220896,warbler,True
+babwar,Bay-breasted Warbler,Parulidae,0.05938666902800096,warbler,True
+chswar,Chestnut-sided Warbler,Parulidae,0.05777972511880748,warbler,True
+bkpwar,Blackpoll Warbler,Parulidae,0.05754044606995111,warbler,True
+camwar,Cape May Warbler,Parulidae,0.056070284166980074,warbler,True
+easblu,Eastern Bluebird,Turdidae,0.05566002339909056,thrush,True
+osprey,Osprey,Pandionidae,0.054942017894628874,other,True
+commer,Common Merganser,Anatidae,0.053164215713357714,other,True
+baleag,Bald Eagle,Accipitridae,0.05107865258983212,other,True
+ovenbi1,Ovenbird,Parulidae,0.04957435784813156,warbler,True
+ruckin,Ruby-crowned Kinglet,Regulidae,0.04885637871380218,other,True
+buhvir,Blue-headed Vireo,Vireonidae,0.04796747746589627,other,True
+phivir,Philadelphia Vireo,Vireonidae,0.04738623680467709,other,True
+norpar,Northern Parula,Parulidae,0.04499298502512907,warbler,True
+woothr,Wood Thrush,Turdidae,0.043386092574105105,thrush,True
+wlswar,Wilson's Warbler,Parulidae,0.04314679324421348,warbler,True
+savspa,Savannah Sparrow,Passerellidae,0.03863379100140176,sparrow,True
+coohaw,Cooper's Hawk,Accipitridae,0.037163660067010836,other,True
+bkbwar,Blackburnian Warbler,Parulidae,0.03647990303600123,warbler,True
+leafly,Least Flycatcher,Tyrannidae,0.03624055621046873,other,True
+boboli,Bobolink,Icteridae,0.0324797372457178,other,True
+palwar,Palm Warbler,Parulidae,0.031317319549386304,warbler,True
+brncre,Brown Creeper,Certhiidae,0.03131729493657903,other,True
+btbwar,Black-throated Blue Warbler,Parulidae,0.030154856463468833,warbler,True
+fiespa,Field Sparrow,Passerellidae,0.029915580460870454,sparrow,True
+fiscro,Fish Crow,Corvidae,0.028753144466477483,other,True
+veery,Veery,Turdidae,0.028274483684912304,thrush,True
+brwhaw,Broad-winged Hawk,Accipitridae,0.027385548565762932,other,True
+amekes,American Kestrel,Falconidae,0.027282993425416253,other,True
+bawwar,Black-and-white Warbler,Parulidae,0.026770147034086634,warbler,True
+merlin,Merlin,Falconidae,0.02639407020069062,other,True
+gockin,Golden-crowned Kinglet,Regulidae,0.026017964713323533,other,True
+shshaw,Sharp-shinned Hawk,Accipitridae,0.024445275910287532,other,True
+easowl1,Eastern Screech-Owl,Strigidae,0.024034997446066533,other,True
+indbun,Indigo Bunting,Cardinalidae,0.023248679732640432,other,True
+brnthr,Brown Thrasher,Mimidae,0.02239392792232213,other,True
+hoowar,Hooded Warbler,Parulidae,0.02082120450271804,warbler,True
+yelwar,Northern Yellow Warbler,Parulidae,0.01982975235734555,warbler,True
+hoomer,Hooded Merganser,Anatidae,0.019761348726452188,other,True
+linspa,Lincoln's Sparrow,Passerellidae,0.019282717033060958,sparrow,True
+barswa,Barn Swallow,Hirundinidae,0.01774417992068105,other,True
+pinwar,Pine Warbler,Parulidae,0.017709994321173372,warbler,True
+gycthr,Gray-cheeked Thrush,Turdidae,0.01723137119559643,thrush,True
+caster1,Caspian Tern,Laridae,0.016992068775000854,other,True
+leasan,Least Sandpiper,Scolopacidae,0.01579542152210332,other,True
+yebfly,Yellow-bellied Flycatcher,Tyrannidae,0.01576123477725734,other,True
+sposan,Spotted Sandpiper,Scolopacidae,0.015043249492290335,other,True
+pibgre,Pied-billed Grebe,Podicipedidae,0.014906499784608021,other,True
+solsan,Solitary Sandpiper,Scolopacidae,0.014701381373722178,other,True
+semplo,Semipalmated Plover,Charadriidae,0.013675701825703443,other,True
+brdowl,Barred Owl,Strigidae,0.013333768775000854,other,True
+gnwtea,Green-winged Teal,Anatidae,0.012957691883483195,other,True
+ambduc,American Black Duck,Anatidae,0.012752579650586345,other,True
+treswa,Tree Swallow,Hirundinidae,0.012752576423125578,other,True
+balori,Baltimore Oriole,Icteridae,0.011795288430373687,other,True
+wiltur,Wild Turkey,Phasianidae,0.011624333700297446,other,True
+grcfly,Great Crested Flycatcher,Tyrannidae,0.01152176064138945,other,True
+winwre3,Winter Wren,Troglodytidae,0.011419209169544258,other,True
+canwar,Canada Warbler,Parulidae,0.010701242873260625,warbler,True
+yetvir,Yellow-throated Vireo,Vireonidae,0.01042769495709255,other,True
+herthr,Hermit Thrush,Turdidae,0.010256766046702453,thrush,True
+normoc,Northern Mockingbird,Mimidae,0.010085796372525555,other,True
+buwwar,Blue-winged Warbler,Parulidae,0.00988066716127047,warbler,True
+comnig,Common Nighthawk,Caprimulgidae,0.00912853488666279,other,True
+lesyel,Lesser Yellowlegs,Scolopacidae,0.009128504776231667,other,True
+lbbgul,Lesser Black-backed Gull,Laridae,0.009060137119217751,other,True
+rufgro,Ruffed Grouse,Phasianidae,0.008855005911313206,other,True
+norwat,Northern Waterthrush,Parulidae,0.00827379641697152,warbler,True
+marwre,Eastern Marsh Wren,Troglodytidae,0.00800027983520804,other,True
+norhar2,Northern Harrier,Accipitridae,0.007966085777291531,other,True
+amgplo,American Golden-Plover,Charadriidae,0.007760971903312934,other,True
+semsan,Semipalmated Sandpiper,Scolopacidae,0.007760945457964375,other,True
+truswa,Trumpeter Swan,Anatidae,0.0076241731819891275,other,True
+buwtea,Blue-winged Teal,Anatidae,0.007419043902355636,other,True
+greyel,Greater Yellowlegs,Scolopacidae,0.007282292820267359,other,True
+grhowl,Great Horned Owl,Strigidae,0.0072139113166262096,other,True
+bnhcow,Brown-headed Cowbird,Icteridae,0.006701089924441861,other,True
+amepip,American Pipit,Motacillidae,0.006495950514547506,other,True
+buggna,Blue-gray Gnatcatcher,Polioptilidae,0.006324985199493999,other,True
+perfal,Peregrine Falcon,Falconidae,0.006188227778727478,other,True
+easmea,Eastern Meadowlark,Icteridae,0.006154061896133201,other,True
+chiswi,Chimney Swift,Apodidae,0.005675434363567986,other,True
+olsfly,Olive-sided Flycatcher,Tyrannidae,0.005641211966221068,other,True
+easkin,Eastern Kingbird,Tyrannidae,0.005504456531847243,other,True
+mouwar,Mourning Warbler,Parulidae,0.005436078156518171,warbler,True
+sander,Sanderling,Scolopacidae,0.005094168344216896,other,True
+prawar,Prairie Warbler,Parulidae,0.00488909204759137,warbler,True
+amewoo,American Woodcock,Scolopacidae,0.0046839023214468875,other,True
+comgal1,Common Gallinule,Rallidae,0.004649755048035831,other,True
+amewig,American Wigeon,Anatidae,0.004615546473383705,other,True
+reshaw,Red-shouldered Hawk,Accipitridae,0.004444607449827344,other,True
+whrsan,White-rumped Sandpiper,Scolopacidae,0.0042394707408800305,other,True
+whcspa,White-crowned Sparrow,Passerellidae,0.004102706369448528,sparrow,True
+pecsan,Pectoral Sandpiper,Scolopacidae,0.004000143717733939,other,True
+rusbla,Rusty Blackbird,Icteridae,0.003624042558719956,other,True
+greegr,Great Egret,Ardeidae,0.0035898838148312765,other,True
+y00475,American Coot,Rallidae,0.0034872963520120345,other,True
+bbwduc,Black-bellied Whistling-Duck,Anatidae,0.003282154169373312,other,True
+purgal2,Purple Gallinule,Rallidae,0.0029848766624499985,other,True
+dunlin,Dunlin,Scolopacidae,0.0029744586515778318,other,True
+banswa,Bank Swallow,Hirundinidae,0.0029402656261752536,other,True
+rehwoo,Red-headed Woodpecker,Picidae,0.0028377108311395264,other,True
+comter,Common Tern,Laridae,0.00266674798112756,other,True
+blkvul,Black Vulture,Cathartidae,0.002564185688399604,other,True
+wilsni1,Wilson's Snipe,Scolopacidae,0.002393235806352354,other,True
+bkbplo,Black-bellied Plover,Charadriidae,0.0023932320763103013,other,True
+yebcuc,Yellow-billed Cuckoo,Cuculidae,0.002359085045642586,other,True
+bcnher,Black-crowned Night Heron,Ardeidae,0.0023248533796027216,other,True
+norsho,Northern Shoveler,Anatidae,0.002256503531744675,other,True
+orcwar,Orange-crowned Warbler,Parulidae,0.002256478419775035,warbler,True
+pinsis,Pine Siskin,Fringillidae,0.0022223053711237987,other,True
+norpin,Northern Pintail,Anatidae,0.0021880939519299805,other,True
+virrai,Virginia Rail,Rallidae,0.0021197439741529626,other,True
+leabit,Least Bittern,Ardeidae,0.0021197346883654144,other,True
+conwar,Connecticut Warbler,Parulidae,0.001914602731717324,warbler,True
+rudduc,Ruddy Duck,Anatidae,0.0018804292009983248,other,True
+nrwswa,Northern Rough-winged Swallow,Hirundinidae,0.0018804018564737256,other,True
+snogoo,Snow Goose,Anatidae,0.0016410836985879858,other,True
+gadwal,Gadwall,Anatidae,0.0016068840541556976,other,True
+purmar,Purple Martin,Hirundinidae,0.0014359585695237446,other,True
+baisan,Baird's Sandpiper,Scolopacidae,0.0014359560566173202,other,True
+nstspa,Nelson's Sparrow,Passerellidae,0.001401765345823789,sparrow,True
+dickci,Dickcissel,Cardinalidae,0.0012991878936032,other,True
+horlar,Horned Lark,Alaudidae,0.00126498172928989,other,True
+cliswa,Cliff Swallow,Hirundinidae,0.0012649796095593013,other,True
+rinphe,Ring-necked Pheasant,Phasianidae,0.001196620157954118,other,False
+sora,Sora,Rallidae,0.0011966178194126294,other,True
+laugul,Laughing Gull,Laridae,0.001162408947314438,other,True
+redhea,Redhead,Anatidae,0.0010256821361414065,other,True

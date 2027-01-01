@@ -1,0 +1,37 @@
+{
+  "seconds_per_window": 5.2235860600005255,
+  "windows_for_all_candidates": 2568,
+  "estimated_hours_on_this_pc": 3.726158056133708,
+  "top_score": {
+    "background": {
+      "median": 0.02014437783509493,
+      "max": 0.028253909200429916
+    },
+    "candidate": {
+      "median": 0.0760868564248085,
+      "max": 0.911074161529541
+    }
+  },
+  "share_with_top_score_at_least": {
+    "0.05": {
+      "background": 0.0,
+      "candidate": 0.6333333333333333
+    },
+    "0.1": {
+      "background": 0.0,
+      "candidate": 0.3
+    },
+    "0.2": {
+      "background": 0.0,
+      "candidate": 0.13333333333333333
+    },
+    "0.3": {
+      "background": 0.0,
+      "candidate": 0.1
+    },
+    "0.5": {
+      "background": 0.0,
+      "candidate": 0.03333333333333333
+    }
+  }
+}

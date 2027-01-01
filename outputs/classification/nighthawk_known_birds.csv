@@ -1,0 +1,4 @@
+true_label,species_known_to_nighthawk,windows,detections,top_species_scores
+norcar,False,119,,ovenbi1 0.01; whtspa 0.00; btbwar 0.00
+amerob,True,49,Passeriformes x1,amerob 0.33; ovenbi1 0.00; bawwar 0.00
+swathr,True,52,,amered 0.00; ovenbi1 0.00; palwar 0.00

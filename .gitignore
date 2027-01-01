@@ -1,5 +1,6 @@
 # Environment
 .venv/
+.venv-nighthawk/
 
 # Data and earlier Colab work
 /data/
@@ -31,3 +32,4 @@ __pycache__/
 *.log
 
 # Small CSVs and plots in outputs/ are deliberately not ignored.
+outputs/classification/all_scores/

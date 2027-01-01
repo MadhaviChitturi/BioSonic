@@ -1,0 +1,19 @@
+{
+  "repository": "DBD-research-group/AST-BirdSet-XCL",
+  "revision": "0424378a3439af32af24f9a208f015b9e3f3bcb5",
+  "weights_sha256": "154a1545e81202a4052970db3ba46dc17dfcea2adaadb422f1f2277448a33f8f",
+  "preprocessing_version": "birdset-86a0777-v1",
+  "sample_rate": 32000,
+  "window_seconds": 5.0,
+  "n_fft": 1024,
+  "hop_length": 320,
+  "n_mels": 128,
+  "amin": 1e-10,
+  "top_db": 80.0,
+  "frames": 1024,
+  "padding_db": -80.0,
+  "mean": -4.268,
+  "std": 4.569,
+  "top_k": 5,
+  "batch_size": 4
+}

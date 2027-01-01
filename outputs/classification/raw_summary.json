@@ -1,0 +1,23 @@
+{
+  "candidates": 2545,
+  "uncertain": 1586,
+  "uncertain_share": 0.6231827111984283,
+  "uncertain_below": 0.1,
+  "most_common_predicted": {
+    "euroys1": 123,
+    "lirplo": 81,
+    "eugplo": 64,
+    "lottit1": 42,
+    "yebwar3": 35,
+    "watrai1": 29,
+    "corplo": 25,
+    "coatit2": 23,
+    "gycthr": 22,
+    "grcfly": 21,
+    "evegro": 19,
+    "spored": 18,
+    "eurwig": 18,
+    "blujay": 18,
+    "ortlon1": 17
+  }
+}

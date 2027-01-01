@@ -1,0 +1,4386 @@
+{
+ "version": "0.3.1",
+ "seconds": 47.29048269998748,
+ "classes": {
+  "order": [
+   "Passeriformes",
+   "Charadriiformes",
+   "Pelecaniformes",
+   "Cuculiformes"
+  ],
+  "family": [
+   "Turdidae",
+   "Parulidae",
+   "Passerellidae",
+   "Cardinalidae",
+   "Ardeidae",
+   "Charadriidae",
+   "Scolopacidae",
+   "Icteridae",
+   "Cuculidae",
+   "Motacillidae",
+   "Calcariidae",
+   "Sittidae",
+   "Laridae",
+   "Bombycillidae",
+   "Haematopodidae"
+  ],
+  "group": [
+   "CUPS",
+   "SWLI",
+   "SFHS",
+   "HSSP",
+   "SBUF",
+   "DESP",
+   "DEWA",
+   "BUNT",
+   "GROS",
+   "THSH",
+   "GCBI",
+   "ZEEP",
+   "DBUP",
+   "BZWA",
+   "CCBRS",
+   "MWAR",
+   "TANA"
+  ],
+  "species": [
+   "amered",
+   "amtspa",
+   "bawwar",
+   "btbwar",
+   "camwar",
+   "chispa",
+   "chswar",
+   "comyel",
+   "daejun",
+   "gycthr",
+   "herthr",
+   "norpar",
+   "ovenbi1",
+   "robgro",
+   "savspa",
+   "swathr",
+   "veery",
+   "whtspa",
+   "woothr",
+   "whcspa",
+   "canwar",
+   "graspa",
+   "indbun",
+   "wlswar",
+   "boboli",
+   "norwat",
+   "palwar",
+   "mouwar",
+   "yerwar",
+   "clcspa",
+   "hoowar",
+   "scatan",
+   "yebcuc",
+   "bkbcuc",
+   "bcnher",
+   "vesspa",
+   "leabit",
+   "uplsan",
+   "amebit",
+   "grnher",
+   "macwar",
+   "dickci",
+   "amepip",
+   "amerob",
+   "greyel",
+   "leasan",
+   "semplo",
+   "shbdow",
+   "sposan",
+   "solsan",
+   "laplon",
+   "rebnut",
+   "naswar",
+   "bkbplo",
+   "blkski",
+   "brespa",
+   "gockin",
+   "greegr",
+   "henspa",
+   "killde",
+   "lesyel",
+   "linspa",
+   "sprpip",
+   "wilsni1",
+   "blkoys"
+  ]
+ },
+ "results": [
+  {
+   "id": "unit01_c00116",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.26002421861364
+     ],
+     [
+      "Charadriiformes",
+      0.006114828781527501
+     ],
+     [
+      "Pelecaniformes",
+      0.0014812779752994736
+     ],
+     [
+      "Cuculiformes",
+      0.0005307842429583253
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.07831830295780963
+     ],
+     [
+      "Turdidae",
+      0.00819405686149087
+     ],
+     [
+      "Passerellidae",
+      0.007354006804551479
+     ],
+     [
+      "Scolopacidae",
+      0.004394097388228812
+     ],
+     [
+      "Cardinalidae",
+      0.0028053743884133495
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.005324826852713165
+     ],
+     [
+      "ZEEP",
+      0.004292268511398448
+     ],
+     [
+      "SBUF",
+      0.004244369062483724
+     ],
+     [
+      "DBUP",
+      0.003280048475084405
+     ],
+     [
+      "HSSP",
+      0.0025651221414991154
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.003254126595787442
+     ],
+     [
+      "palwar",
+      0.0027986707127280533
+     ],
+     [
+      "swathr",
+      0.0026617667629277456
+     ],
+     [
+      "daejun",
+      0.0020519538678870717
+     ],
+     [
+      "vesspa",
+      0.0019964620063149486
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c00182",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9713354393428227
+     ],
+     [
+      "Charadriiformes",
+      0.006180472788672169
+     ],
+     [
+      "Pelecaniformes",
+      0.0014854497739280523
+     ],
+     [
+      "Cuculiformes",
+      0.0005309344422497865
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9543951647774377
+     ],
+     [
+      "Passerellidae",
+      0.006677857554783643
+     ],
+     [
+      "Scolopacidae",
+      0.004420594993303098
+     ],
+     [
+      "Turdidae",
+      0.004085688550933526
+     ],
+     [
+      "Cardinalidae",
+      0.002790555805696522
+     ]
+    ],
+    "group": [
+     [
+      "BZWA",
+      0.9817317010100061
+     ],
+     [
+      "THSH",
+      0.0030825048833205172
+     ],
+     [
+      "SBUF",
+      0.0026119309951563724
+     ],
+     [
+      "HSSP",
+      0.0025329694676760393
+     ],
+     [
+      "DBUP",
+      0.0023591546192371386
+     ]
+    ],
+    "species": [
+     [
+      "hoowar",
+      0.38474758634021383
+     ],
+     [
+      "chswar",
+      0.024275674613453695
+     ],
+     [
+      "comyel",
+      0.004110034428181832
+     ],
+     [
+      "ovenbi1",
+      0.002995070317084938
+     ],
+     [
+      "palwar",
+      0.0027916368414732237
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.0,
+     "end_sec": 1.6,
+     "order": "Passeriformes",
+     "prob_order": 0.9713354110717773,
+     "family": "Parulidae",
+     "prob_family": 0.9543952345848083,
+     "group": "BZWA",
+     "prob_group": 0.9817317128181458,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "BZWA",
+     "prob": 0.9817317128181458
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00219",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.31583660138538044
+     ],
+     [
+      "Charadriiformes",
+      0.0063790462856066115
+     ],
+     [
+      "Pelecaniformes",
+      0.0014886203517387691
+     ],
+     [
+      "Cuculiformes",
+      0.0005320499432936576
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.10415008789891936
+     ],
+     [
+      "Passerellidae",
+      0.06686678221201138
+     ],
+     [
+      "Scolopacidae",
+      0.004471885842350515
+     ],
+     [
+      "Turdidae",
+      0.0040242670516462
+     ],
+     [
+      "Cardinalidae",
+      0.0028885804234332446
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.09390734563094222
+     ],
+     [
+      "SBUF",
+      0.0032369965275999093
+     ],
+     [
+      "THSH",
+      0.0030634069407291025
+     ],
+     [
+      "HSSP",
+      0.002635638242655753
+     ],
+     [
+      "DBUP",
+      0.0025587920978007383
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.003139459167075773
+     ],
+     [
+      "palwar",
+      0.002830078945012068
+     ],
+     [
+      "daejun",
+      0.0021458720007130655
+     ],
+     [
+      "vesspa",
+      0.002025063059842778
+     ],
+     [
+      "woothr",
+      0.001896961226026065
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c00280",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.6872909493655661
+     ],
+     [
+      "Charadriiformes",
+      0.006085247412780239
+     ],
+     [
+      "Pelecaniformes",
+      0.0014815553824436166
+     ],
+     [
+      "Cuculiformes",
+      0.0005314847946047578
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.1569348340037688
+     ],
+     [
+      "Passerellidae",
+      0.007610863869874476
+     ],
+     [
+      "Scolopacidae",
+      0.004414829216010382
+     ],
+     [
+      "Turdidae",
+      0.0036957503955824425
+     ],
+     [
+      "Cardinalidae",
+      0.00281139711309402
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.018006202296353895
+     ],
+     [
+      "DBUP",
+      0.0071244305915023716
+     ],
+     [
+      "ZEEP",
+      0.0036581243352864844
+     ],
+     [
+      "THSH",
+      0.002861183691429213
+     ],
+     [
+      "HSSP",
+      0.0025640147972202268
+     ]
+    ],
+    "species": [
+     [
+      "yerwar",
+      0.009192876282438929
+     ],
+     [
+      "ovenbi1",
+      0.0034497938606554163
+     ],
+     [
+      "palwar",
+      0.002951845208297057
+     ],
+     [
+      "daejun",
+      0.0020664579300803884
+     ],
+     [
+      "vesspa",
+      0.002010299018183813
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c00456",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9719828414074136
+     ],
+     [
+      "Charadriiformes",
+      0.006810906089473558
+     ],
+     [
+      "Pelecaniformes",
+      0.0014911899538725456
+     ],
+     [
+      "Cuculiformes",
+      0.0005309746024733748
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.23027394389485556
+     ],
+     [
+      "Cardinalidae",
+      0.0481051041499246
+     ],
+     [
+      "Passerellidae",
+      0.006630409430490684
+     ],
+     [
+      "Scolopacidae",
+      0.004561165154143028
+     ],
+     [
+      "Ardeidae",
+      0.0015580857881927201
+     ]
+    ],
+    "group": [
+     [
+      "GROS",
+      0.040687264542976
+     ],
+     [
+      "THSH",
+      0.03467264716996911
+     ],
+     [
+      "SBUF",
+      0.0027344099113148137
+     ],
+     [
+      "HSSP",
+      0.0025361365015109344
+     ],
+     [
+      "DBUP",
+      0.0022948252955939715
+     ]
+    ],
+    "species": [
+     [
+      "robgro",
+      0.06310262422253028
+     ],
+     [
+      "swathr",
+      0.0065499239659535
+     ],
+     [
+      "ovenbi1",
+      0.003161782726246647
+     ],
+     [
+      "palwar",
+      0.0029331121158126866
+     ],
+     [
+      "woothr",
+      0.0025954610846899615
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9719828963279724,
+     "family": null,
+     "prob_family": null,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Passeriformes",
+     "prob": 0.9719828963279724
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00493",
+   "windows": 13,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722203608265396
+     ],
+     [
+      "Charadriiformes",
+      0.0062347451051492
+     ],
+     [
+      "Pelecaniformes",
+      0.001483256305545705
+     ],
+     [
+      "Cuculiformes",
+      0.0005312372759402645
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9563633829976823
+     ],
+     [
+      "Passerellidae",
+      0.00783582314228747
+     ],
+     [
+      "Scolopacidae",
+      0.004424991169873861
+     ],
+     [
+      "Turdidae",
+      0.0041299298409791995
+     ],
+     [
+      "Cardinalidae",
+      0.0027930306841584484
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.9626108391958211
+     ],
+     [
+      "DBUP",
+      0.7359538106793756
+     ],
+     [
+      "SBUF",
+      0.10145367811504752
+     ],
+     [
+      "BZWA",
+      0.003133200928207618
+     ],
+     [
+      "THSH",
+      0.003105016990545211
+     ]
+    ],
+    "species": [
+     [
+      "yerwar",
+      0.24800728538607916
+     ],
+     [
+      "ovenbi1",
+      0.006043645077121686
+     ],
+     [
+      "palwar",
+      0.003958729243551631
+     ],
+     [
+      "camwar",
+      0.002712163032942496
+     ],
+     [
+      "daejun",
+      0.0020783287480154334
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.2,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9720420241355896,
+     "family": "Parulidae",
+     "prob_family": 0.9534726738929749,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Parulidae",
+     "prob": 0.9534726738929749
+    },
+    {
+     "start_sec": 1.4000000000000001,
+     "end_sec": 3.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9722203612327576,
+     "family": "Parulidae",
+     "prob_family": 0.956363320350647,
+     "group": "ZEEP",
+     "prob_group": 0.9626109004020691,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "ZEEP",
+     "prob": 0.9626109004020691
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00588",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722209864453001
+     ],
+     [
+      "Charadriiformes",
+      0.00616904823836669
+     ],
+     [
+      "Pelecaniformes",
+      0.0014814192500535472
+     ],
+     [
+      "Cuculiformes",
+      0.0005335112948112382
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9562074632755221
+     ],
+     [
+      "Passerellidae",
+      0.006628790699726699
+     ],
+     [
+      "Scolopacidae",
+      0.004408507877495022
+     ],
+     [
+      "Turdidae",
+      0.003623098121298793
+     ],
+     [
+      "Cardinalidae",
+      0.002761103702460391
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.9617538985737465
+     ],
+     [
+      "SBUF",
+      0.034181539798577444
+     ],
+     [
+      "DBUP",
+      0.0029980114139644153
+     ],
+     [
+      "THSH",
+      0.002821399745140224
+     ],
+     [
+      "HSSP",
+      0.002531068131578124
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.007117762094426572
+     ],
+     [
+      "palwar",
+      0.0029520318098524585
+     ],
+     [
+      "camwar",
+      0.00225334602226079
+     ],
+     [
+      "daejun",
+      0.002036897161805639
+     ],
+     [
+      "vesspa",
+      0.0020054409862409347
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9722210168838501,
+     "family": "Parulidae",
+     "prob_family": 0.9562074542045593,
+     "group": "ZEEP",
+     "prob_group": 0.9617539048194885,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "ZEEP",
+     "prob": 0.9617539048194885
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00681",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722326274081218
+     ],
+     [
+      "Charadriiformes",
+      0.006163839632187346
+     ],
+     [
+      "Pelecaniformes",
+      0.0014806150424133432
+     ],
+     [
+      "Cuculiformes",
+      0.0005305902569289398
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9563581790913339
+     ],
+     [
+      "Passerellidae",
+      0.0066442505287049895
+     ],
+     [
+      "Scolopacidae",
+      0.0044002549398946605
+     ],
+     [
+      "Turdidae",
+      0.00361847349594015
+     ],
+     [
+      "Cardinalidae",
+      0.002781100557127938
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.9627327567519746
+     ],
+     [
+      "THSH",
+      0.0028191163131537837
+     ],
+     [
+      "SBUF",
+      0.0028173105402364775
+     ],
+     [
+      "BZWA",
+      0.0026971825430748744
+     ],
+     [
+      "DBUP",
+      0.0025617920558033587
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030552709469867986
+     ],
+     [
+      "palwar",
+      0.0028775144014117704
+     ],
+     [
+      "daejun",
+      0.0020453790540139187
+     ],
+     [
+      "vesspa",
+      0.0019915442007659608
+     ],
+     [
+      "woothr",
+      0.0018807522912774694
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.2,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9722325205802917,
+     "family": "Parulidae",
+     "prob_family": 0.9563581943511963,
+     "group": "ZEEP",
+     "prob_group": 0.96273273229599,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "ZEEP",
+     "prob": 0.96273273229599
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00724",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9159158773511822
+     ],
+     [
+      "Charadriiformes",
+      0.006169562171126388
+     ],
+     [
+      "Pelecaniformes",
+      0.0014832472533078556
+     ],
+     [
+      "Cuculiformes",
+      0.0005317216768532071
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9089298217658214
+     ],
+     [
+      "Passerellidae",
+      0.0072173212265093
+     ],
+     [
+      "Scolopacidae",
+      0.004443346818535227
+     ],
+     [
+      "Turdidae",
+      0.0039043035238493914
+     ],
+     [
+      "Cardinalidae",
+      0.0027992275997757274
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.782029786248203
+     ],
+     [
+      "THSH",
+      0.0029959855190762165
+     ],
+     [
+      "DBUP",
+      0.0027508736352069157
+     ],
+     [
+      "HSSP",
+      0.0025650694577037765
+     ],
+     [
+      "BZWA",
+      0.002244905910900672
+     ]
+    ],
+    "species": [
+     [
+      "btbwar",
+      0.5038669975348677
+     ],
+     [
+      "ovenbi1",
+      0.0031893636867858823
+     ],
+     [
+      "palwar",
+      0.0028921034428483683
+     ],
+     [
+      "daejun",
+      0.0020870559146433914
+     ],
+     [
+      "vesspa",
+      0.001998403209346274
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.2,
+     "end_sec": 1.8,
+     "order": "Passeriformes",
+     "prob_order": 0.9159159064292908,
+     "family": "Parulidae",
+     "prob_family": 0.9089298248291016,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Parulidae",
+     "prob": 0.9089298248291016
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00857",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9719823157187653
+     ],
+     [
+      "Charadriiformes",
+      0.0062686172643744735
+     ],
+     [
+      "Pelecaniformes",
+      0.001483719468499952
+     ],
+     [
+      "Cuculiformes",
+      0.0005319445281453093
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9567683184546804
+     ],
+     [
+      "Passerellidae",
+      0.006913983941693081
+     ],
+     [
+      "Scolopacidae",
+      0.004451624587974667
+     ],
+     [
+      "Cardinalidae",
+      0.003305606186444098
+     ],
+     [
+      "Ardeidae",
+      0.0015530834553449447
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.9424370113805746
+     ],
+     [
+      "HSSP",
+      0.0025330052589241773
+     ],
+     [
+      "SBUF",
+      0.002432452907341947
+     ],
+     [
+      "DBUP",
+      0.0021962283321758794
+     ],
+     [
+      "BZWA",
+      0.001835343583709636
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8470933538708441
+     ],
+     [
+      "ovenbi1",
+      0.0030110355559775513
+     ],
+     [
+      "palwar",
+      0.002784977695571232
+     ],
+     [
+      "woothr",
+      0.002178456445907873
+     ],
+     [
+      "daejun",
+      0.0020375009948624596
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9719823598861694,
+     "family": "Turdidae",
+     "prob_family": 0.9567683339118958,
+     "group": "THSH",
+     "prob_group": 0.9424369931221008,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "THSH",
+     "prob": 0.9424369931221008
+    }
+   ]
+  },
+  {
+   "id": "unit01_c00898",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.969241413658374
+     ],
+     [
+      "Charadriiformes",
+      0.006262754101746376
+     ],
+     [
+      "Pelecaniformes",
+      0.0014838113454748074
+     ],
+     [
+      "Cuculiformes",
+      0.0005309811116598567
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9517068946996069
+     ],
+     [
+      "Passerellidae",
+      0.00704929768939613
+     ],
+     [
+      "Scolopacidae",
+      0.004442749865781255
+     ],
+     [
+      "Cardinalidae",
+      0.0030115170586731037
+     ],
+     [
+      "Ardeidae",
+      0.0015528839683307473
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.9349147428795052
+     ],
+     [
+      "SBUF",
+      0.0026049555320580395
+     ],
+     [
+      "HSSP",
+      0.00254260140480977
+     ],
+     [
+      "DBUP",
+      0.002350799446641336
+     ],
+     [
+      "BZWA",
+      0.0019338644969260832
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8151392108677562
+     ],
+     [
+      "ovenbi1",
+      0.003089473541649387
+     ],
+     [
+      "palwar",
+      0.0027907317802870935
+     ],
+     [
+      "veery",
+      0.002430664251906959
+     ],
+     [
+      "woothr",
+      0.002153303711686614
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.4000000000000004,
+     "order": "Passeriformes",
+     "prob_order": 0.9692413806915283,
+     "family": "Turdidae",
+     "prob_family": 0.9517068862915039,
+     "group": "THSH",
+     "prob_group": 0.934914767742157,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "THSH",
+     "prob": 0.934914767742157
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01009",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.7880329745782784
+     ],
+     [
+      "Charadriiformes",
+      0.0063069518725239184
+     ],
+     [
+      "Pelecaniformes",
+      0.0014857915248870444
+     ],
+     [
+      "Cuculiformes",
+      0.0005329696457363676
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.07188806676268587
+     ],
+     [
+      "Passerellidae",
+      0.015894073081778117
+     ],
+     [
+      "Turdidae",
+      0.0044528728638282816
+     ],
+     [
+      "Scolopacidae",
+      0.0044335707873682
+     ],
+     [
+      "Cardinalidae",
+      0.0028272558554154163
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.04026715048476388
+     ],
+     [
+      "DBUP",
+      0.012815442231751326
+     ],
+     [
+      "THSH",
+      0.0032234925140911938
+     ],
+     [
+      "SBUF",
+      0.0031722690584269934
+     ],
+     [
+      "HSSP",
+      0.0025713276511526778
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.003302545381808607
+     ],
+     [
+      "palwar",
+      0.0028908608978619153
+     ],
+     [
+      "daejun",
+      0.002109939454364703
+     ],
+     [
+      "vesspa",
+      0.002004849678377658
+     ],
+     [
+      "woothr",
+      0.001918720182626388
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c01196",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722181015337263
+     ],
+     [
+      "Charadriiformes",
+      0.006860585471903273
+     ],
+     [
+      "Pelecaniformes",
+      0.0014838681285008499
+     ],
+     [
+      "Cuculiformes",
+      0.0005311126174247416
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.9955623569492537
+     ],
+     [
+      "Scolopacidae",
+      0.00470412947772123
+     ],
+     [
+      "Turdidae",
+      0.004016839988774488
+     ],
+     [
+      "Cardinalidae",
+      0.0028717370582924803
+     ],
+     [
+      "Ardeidae",
+      0.0015536212630776502
+     ]
+    ],
+    "group": [
+     [
+      "SFHS",
+      0.9900664573389215
+     ],
+     [
+      "THSH",
+      0.003106078362286851
+     ],
+     [
+      "SBUF",
+      0.002741300599219264
+     ],
+     [
+      "HSSP",
+      0.002578383137454259
+     ],
+     [
+      "DBUP",
+      0.002418659616838295
+     ]
+    ],
+    "species": [
+     [
+      "whtspa",
+      0.9983170180873854
+     ],
+     [
+      "ovenbi1",
+      0.003050344616528018
+     ],
+     [
+      "palwar",
+      0.0028080264026486583
+     ],
+     [
+      "daejun",
+      0.002074665520653206
+     ],
+     [
+      "vesspa",
+      0.002005054044099902
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.2,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9722180962562561,
+     "family": "Passerellidae",
+     "prob_family": 0.9955623149871826,
+     "group": "SFHS",
+     "prob_group": 0.990066409111023,
+     "species": "whtspa",
+     "prob_species": 0.9983170032501221,
+     "predicted_category": "whtspa",
+     "prob": 0.9983170032501221
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01318",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.08681910574437854
+     ],
+     [
+      "Charadriiformes",
+      0.006299468887759651
+     ],
+     [
+      "Pelecaniformes",
+      0.001493907240177781
+     ],
+     [
+      "Cuculiformes",
+      0.0005325821586437447
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.0126832153794706
+     ],
+     [
+      "Passerellidae",
+      0.007320055406358456
+     ],
+     [
+      "Scolopacidae",
+      0.004481398508984423
+     ],
+     [
+      "Cardinalidae",
+      0.0028465692292762973
+     ],
+     [
+      "Ardeidae",
+      0.0015623876122318418
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.006965448355247098
+     ],
+     [
+      "SBUF",
+      0.0030404692572004225
+     ],
+     [
+      "DBUP",
+      0.0025545113297727995
+     ],
+     [
+      "HSSP",
+      0.002550760871933416
+     ],
+     [
+      "BZWA",
+      0.002307493809119613
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030780762972769057
+     ],
+     [
+      "palwar",
+      0.0028007168299203976
+     ],
+     [
+      "swathr",
+      0.0027898670580374543
+     ],
+     [
+      "daejun",
+      0.0020581718502471944
+     ],
+     [
+      "woothr",
+      0.0020279866642679547
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c01322",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.6321865452955635
+     ],
+     [
+      "Charadriiformes",
+      0.006079333710726793
+     ],
+     [
+      "Pelecaniformes",
+      0.0014834478383003772
+     ],
+     [
+      "Cuculiformes",
+      0.0005313354473820097
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.24200772559427056
+     ],
+     [
+      "Passerellidae",
+      0.007064467190769336
+     ],
+     [
+      "Scolopacidae",
+      0.004430830531903775
+     ],
+     [
+      "Turdidae",
+      0.0036065575065915905
+     ],
+     [
+      "Cardinalidae",
+      0.0028428392972661143
+     ]
+    ],
+    "group": [
+     [
+      "BZWA",
+      0.04945307406089885
+     ],
+     [
+      "SBUF",
+      0.010905885538420609
+     ],
+     [
+      "ZEEP",
+      0.0033147046593885463
+     ],
+     [
+      "THSH",
+      0.0028036816780992735
+     ],
+     [
+      "DBUP",
+      0.002786337546373796
+     ]
+    ],
+    "species": [
+     [
+      "palwar",
+      0.00831869097590209
+     ],
+     [
+      "chswar",
+      0.003932822512608936
+     ],
+     [
+      "ovenbi1",
+      0.0031646127580244507
+     ],
+     [
+      "daejun",
+      0.0020654645546975044
+     ],
+     [
+      "vesspa",
+      0.00199909408412525
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c01381",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722131999926629
+     ],
+     [
+      "Charadriiformes",
+      0.006118731725974302
+     ],
+     [
+      "Pelecaniformes",
+      0.0014827756592772424
+     ],
+     [
+      "Cuculiformes",
+      0.0005310303303319682
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9561697751475585
+     ],
+     [
+      "Passerellidae",
+      0.00678143823717088
+     ],
+     [
+      "Scolopacidae",
+      0.004428342407595105
+     ],
+     [
+      "Turdidae",
+      0.004343941978550321
+     ],
+     [
+      "Cardinalidae",
+      0.0027830562759221258
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.9625662632986268
+     ],
+     [
+      "THSH",
+      0.00323962906386162
+     ],
+     [
+      "SBUF",
+      0.0027166899964130263
+     ],
+     [
+      "HSSP",
+      0.002531847990265606
+     ],
+     [
+      "DBUP",
+      0.002361092967856736
+     ]
+    ],
+    "species": [
+     [
+      "norwat",
+      0.0030313161557858175
+     ],
+     [
+      "ovenbi1",
+      0.0030300527311447538
+     ],
+     [
+      "palwar",
+      0.00289892808937916
+     ],
+     [
+      "camwar",
+      0.0028522134200969175
+     ],
+     [
+      "daejun",
+      0.0020385743800757305
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9722132682800293,
+     "family": "Parulidae",
+     "prob_family": 0.956169843673706,
+     "group": "ZEEP",
+     "prob_group": 0.9625662565231323,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "ZEEP",
+     "prob": 0.9625662565231323
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01432",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9699131727075719
+     ],
+     [
+      "Charadriiformes",
+      0.007081916366580027
+     ],
+     [
+      "Pelecaniformes",
+      0.0014867338274253217
+     ],
+     [
+      "Cuculiformes",
+      0.0005333855796685891
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9531323983202383
+     ],
+     [
+      "Passerellidae",
+      0.008478585207362197
+     ],
+     [
+      "Scolopacidae",
+      0.004638785192367881
+     ],
+     [
+      "Cardinalidae",
+      0.0031862309705877677
+     ],
+     [
+      "Ardeidae",
+      0.0015550168361506767
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.937441621974567
+     ],
+     [
+      "SBUF",
+      0.0030162484147912313
+     ],
+     [
+      "DBUP",
+      0.002728831453697252
+     ],
+     [
+      "HSSP",
+      0.002563742992549162
+     ],
+     [
+      "BZWA",
+      0.001990459655969067
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8770474467698428
+     ],
+     [
+      "ovenbi1",
+      0.0033198474677990355
+     ],
+     [
+      "palwar",
+      0.0027950406015966535
+     ],
+     [
+      "woothr",
+      0.0020596383632377558
+     ],
+     [
+      "daejun",
+      0.00205834555017616
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.0,
+     "end_sec": 1.8,
+     "order": "Passeriformes",
+     "prob_order": 0.967308759689331,
+     "family": "Turdidae",
+     "prob_family": 0.9531323909759521,
+     "group": "THSH",
+     "prob_group": 0.9374415874481201,
+     "species": "swathr",
+     "prob_species": 0.8770474195480347,
+     "predicted_category": "swathr",
+     "prob": 0.8770474195480347
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01523",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9707270768930227
+     ],
+     [
+      "Charadriiformes",
+      0.006296931253338701
+     ],
+     [
+      "Pelecaniformes",
+      0.0014853154786934504
+     ],
+     [
+      "Cuculiformes",
+      0.0005319672992063701
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9133395264884392
+     ],
+     [
+      "Passerellidae",
+      0.006878963805527822
+     ],
+     [
+      "Scolopacidae",
+      0.004519871502256363
+     ],
+     [
+      "Cardinalidae",
+      0.0043603961531233785
+     ],
+     [
+      "Ardeidae",
+      0.001555086787416949
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.803693309346022
+     ],
+     [
+      "SBUF",
+      0.002577683669956708
+     ],
+     [
+      "HSSP",
+      0.002536288106596385
+     ],
+     [
+      "DBUP",
+      0.0022859699978750978
+     ],
+     [
+      "BZWA",
+      0.0018570715266099057
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.674137072478485
+     ],
+     [
+      "ovenbi1",
+      0.0031604197420919736
+     ],
+     [
+      "palwar",
+      0.002796257845759696
+     ],
+     [
+      "woothr",
+      0.0024793885976038847
+     ],
+     [
+      "veery",
+      0.0021555745587183085
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9707270860671997,
+     "family": "Turdidae",
+     "prob_family": 0.9133395552635193,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Turdidae",
+     "prob": 0.9133395552635193
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01549",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9687788159786614
+     ],
+     [
+      "Charadriiformes",
+      0.0065043065623901514
+     ],
+     [
+      "Pelecaniformes",
+      0.0014897476864722016
+     ],
+     [
+      "Cuculiformes",
+      0.0005323377173856853
+     ]
+    ],
+    "family": [
+     [
+      "Cardinalidae",
+      0.9806514611234315
+     ],
+     [
+      "Turdidae",
+      0.8865223880946274
+     ],
+     [
+      "Passerellidae",
+      0.007271448508240972
+     ],
+     [
+      "Scolopacidae",
+      0.0045590488520797865
+     ],
+     [
+      "Ardeidae",
+      0.0015562217320112374
+     ]
+    ],
+    "group": [
+     [
+      "GROS",
+      0.995140215859617
+     ],
+     [
+      "THSH",
+      0.775916937593022
+     ],
+     [
+      "SBUF",
+      0.002812320095134627
+     ],
+     [
+      "HSSP",
+      0.0025560602108606
+     ],
+     [
+      "DBUP",
+      0.002510351195226579
+     ]
+    ],
+    "species": [
+     [
+      "robgro",
+      0.9978221497221134
+     ],
+     [
+      "swathr",
+      0.5640098781065674
+     ],
+     [
+      "ovenbi1",
+      0.003159735057685461
+     ],
+     [
+      "palwar",
+      0.0031516723076244297
+     ],
+     [
+      "woothr",
+      0.002979139916567715
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.4000000000000004,
+     "order": "Passeriformes",
+     "prob_order": 0.9687787890434265,
+     "family": null,
+     "prob_family": null,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Passeriformes",
+     "prob": 0.9687787890434265
+    },
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9678229093551636,
+     "family": "Cardinalidae",
+     "prob_family": 0.9806514382362366,
+     "group": "GROS",
+     "prob_group": 0.9951401948928833,
+     "species": "robgro",
+     "prob_species": 0.9978221654891968,
+     "predicted_category": "robgro",
+     "prob": 0.9978221654891968
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01637",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9722249831310035
+     ],
+     [
+      "Charadriiformes",
+      0.006496808711657262
+     ],
+     [
+      "Pelecaniformes",
+      0.00148514526386794
+     ],
+     [
+      "Cuculiformes",
+      0.0005321832953226061
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.995542315234014
+     ],
+     [
+      "Scolopacidae",
+      0.004542981245120996
+     ],
+     [
+      "Turdidae",
+      0.004203114368852046
+     ],
+     [
+      "Cardinalidae",
+      0.0028784909607197495
+     ],
+     [
+      "Parulidae",
+      0.00252557953871595
+     ]
+    ],
+    "group": [
+     [
+      "SFHS",
+      0.9901030644583537
+     ],
+     [
+      "DESP",
+      0.9753017895583322
+     ],
+     [
+      "THSH",
+      0.0031623551632757644
+     ],
+     [
+      "ZEEP",
+      0.0027759660586306554
+     ],
+     [
+      "HSSP",
+      0.0026434355438575597
+     ]
+    ],
+    "species": [
+     [
+      "whtspa",
+      0.9983622588641492
+     ],
+     [
+      "savspa",
+      0.9944668361223629
+     ],
+     [
+      "ovenbi1",
+      0.00312955351058267
+     ],
+     [
+      "palwar",
+      0.002871010869048277
+     ],
+     [
+      "daejun",
+      0.0021149842848935865
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9721596240997314,
+     "family": "Passerellidae",
+     "prob_family": 0.9955152869224548,
+     "group": "SFHS",
+     "prob_group": 0.9900348782539368,
+     "species": "whtspa",
+     "prob_species": 0.9983622431755066,
+     "predicted_category": "whtspa",
+     "prob": 0.9983622431755066
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01688",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.008832154136254034
+     ],
+     [
+      "Charadriiformes",
+      0.006271715920778862
+     ],
+     [
+      "Pelecaniformes",
+      0.0014857382649370696
+     ],
+     [
+      "Cuculiformes",
+      0.0005327190980199364
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.007345437582817536
+     ],
+     [
+      "Turdidae",
+      0.004615958990828106
+     ],
+     [
+      "Scolopacidae",
+      0.004460327911266469
+     ],
+     [
+      "Cardinalidae",
+      0.0028316478192143752
+     ],
+     [
+      "Ardeidae",
+      0.0015549869500133238
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.0034262470046192736
+     ],
+     [
+      "SBUF",
+      0.0027646661423388554
+     ],
+     [
+      "HSSP",
+      0.0025494168782112573
+     ],
+     [
+      "DBUP",
+      0.0024285933150841542
+     ],
+     [
+      "BZWA",
+      0.0020397859710446216
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030822476020602274
+     ],
+     [
+      "palwar",
+      0.0028070340565426403
+     ],
+     [
+      "daejun",
+      0.0020506759093054665
+     ],
+     [
+      "vesspa",
+      0.0019968131168331556
+     ],
+     [
+      "woothr",
+      0.0019185729439270796
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c01736",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.972216189685007
+     ],
+     [
+      "Charadriiformes",
+      0.006352010676822976
+     ],
+     [
+      "Pelecaniformes",
+      0.0014817054418002932
+     ],
+     [
+      "Cuculiformes",
+      0.0005311177248510919
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9558869362606757
+     ],
+     [
+      "Passerellidae",
+      0.006883993945592034
+     ],
+     [
+      "Turdidae",
+      0.004668258621834211
+     ],
+     [
+      "Scolopacidae",
+      0.004421717172119595
+     ],
+     [
+      "Cardinalidae",
+      0.0028309229650135626
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.9393674846900759
+     ],
+     [
+      "DBUP",
+      0.02175577643596962
+     ],
+     [
+      "THSH",
+      0.0033732119625585312
+     ],
+     [
+      "HSSP",
+      0.0025610992401326922
+     ],
+     [
+      "BZWA",
+      0.001983040148250023
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.9854533947867666
+     ],
+     [
+      "amered",
+      0.012483212753295475
+     ],
+     [
+      "yerwar",
+      0.005381984655284829
+     ],
+     [
+      "palwar",
+      0.0029789833052769705
+     ],
+     [
+      "daejun",
+      0.0021011736287322234
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9722161889076233,
+     "family": "Parulidae",
+     "prob_family": 0.955886960029602,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Parulidae",
+     "prob": 0.955886960029602
+    }
+   ]
+  },
+  {
+   "id": "unit01_c01915",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.964426881796947
+     ],
+     [
+      "Charadriiformes",
+      0.006648820528281634
+     ],
+     [
+      "Pelecaniformes",
+      0.0015258380242139178
+     ],
+     [
+      "Cuculiformes",
+      0.0005310449267171656
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.6607769902674897
+     ],
+     [
+      "Passerellidae",
+      0.007306385280649135
+     ],
+     [
+      "Cardinalidae",
+      0.004685680126838742
+     ],
+     [
+      "Scolopacidae",
+      0.00464913853165437
+     ],
+     [
+      "Ardeidae",
+      0.0015888334504973718
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.31701142732276383
+     ],
+     [
+      "SBUF",
+      0.0029225785059696723
+     ],
+     [
+      "HSSP",
+      0.002548647619790735
+     ],
+     [
+      "DBUP",
+      0.002467304006979031
+     ],
+     [
+      "GROS",
+      0.0022837488223744332
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.008511684509804447
+     ],
+     [
+      "veery",
+      0.003891207415264579
+     ],
+     [
+      "woothr",
+      0.0032436910600016347
+     ],
+     [
+      "ovenbi1",
+      0.003218725774957041
+     ],
+     [
+      "palwar",
+      0.002874701406116322
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c02032",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9713494998662534
+     ],
+     [
+      "Charadriiformes",
+      0.006253923652037094
+     ],
+     [
+      "Pelecaniformes",
+      0.0014830752062115927
+     ],
+     [
+      "Cuculiformes",
+      0.0005316977294611554
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.9506756491744669
+     ],
+     [
+      "Turdidae",
+      0.014259163461917952
+     ],
+     [
+      "Passerellidae",
+      0.007105769567874152
+     ],
+     [
+      "Scolopacidae",
+      0.004430594917549742
+     ],
+     [
+      "Cardinalidae",
+      0.0029095341210410492
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.6926575321461559
+     ],
+     [
+      "DBUP",
+      0.0654590897422756
+     ],
+     [
+      "THSH",
+      0.006993321109748197
+     ],
+     [
+      "ZEEP",
+      0.006630150998371156
+     ],
+     [
+      "HSSP",
+      0.0025439918642618476
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.6261119579911223
+     ],
+     [
+      "yerwar",
+      0.034017141038715046
+     ],
+     [
+      "swathr",
+      0.00329386275979754
+     ],
+     [
+      "palwar",
+      0.002972780912612665
+     ],
+     [
+      "woothr",
+      0.0021588912805053286
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 2.2,
+     "order": "Passeriformes",
+     "prob_order": 0.9711562991142273,
+     "family": "Parulidae",
+     "prob_family": 0.9506756663322449,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Parulidae",
+     "prob": 0.9506756663322449
+    }
+   ]
+  },
+  {
+   "id": "unit01_c02300",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9699471407764678
+     ],
+     [
+      "Charadriiformes",
+      0.006241721702436688
+     ],
+     [
+      "Pelecaniformes",
+      0.0014852347115315565
+     ],
+     [
+      "Cuculiformes",
+      0.0005327911981968667
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9532208181707704
+     ],
+     [
+      "Passerellidae",
+      0.008179305956925351
+     ],
+     [
+      "Scolopacidae",
+      0.004459882191251068
+     ],
+     [
+      "Cardinalidae",
+      0.0029564502601556538
+     ],
+     [
+      "Ardeidae",
+      0.0015550344241205066
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.9384713722692504
+     ],
+     [
+      "SBUF",
+      0.003282661982213455
+     ],
+     [
+      "DBUP",
+      0.002700775385638236
+     ],
+     [
+      "HSSP",
+      0.002563517210995838
+     ],
+     [
+      "BZWA",
+      0.0019569661593529875
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8243739294774268
+     ],
+     [
+      "ovenbi1",
+      0.0031483285258423733
+     ],
+     [
+      "palwar",
+      0.002799217285317494
+     ],
+     [
+      "woothr",
+      0.002087834924338711
+     ],
+     [
+      "daejun",
+      0.0020550088441601477
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 1.6,
+     "order": "Passeriformes",
+     "prob_order": 0.969947099685669,
+     "family": "Turdidae",
+     "prob_family": 0.953220784664154,
+     "group": "THSH",
+     "prob_group": 0.9384713768959045,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "THSH",
+     "prob": 0.9384713768959045
+    }
+   ]
+  },
+  {
+   "id": "unit01_c02310",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.7941467730815491
+     ],
+     [
+      "Charadriiformes",
+      0.006349501506945815
+     ],
+     [
+      "Pelecaniformes",
+      0.001487484301858019
+     ],
+     [
+      "Cuculiformes",
+      0.0005320497833391175
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.044696142746494465
+     ],
+     [
+      "Passerellidae",
+      0.017091741170262065
+     ],
+     [
+      "Parulidae",
+      0.006661080579855982
+     ],
+     [
+      "Scolopacidae",
+      0.0044760978970339454
+     ],
+     [
+      "Cardinalidae",
+      0.0035411661130032215
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.0257798652932863
+     ],
+     [
+      "ZEEP",
+      0.007448200356342585
+     ],
+     [
+      "SBUF",
+      0.004852222931386958
+     ],
+     [
+      "DBUP",
+      0.0032958988403500285
+     ],
+     [
+      "HSSP",
+      0.002721675203337345
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.016887780744679108
+     ],
+     [
+      "ovenbi1",
+      0.003319952986139052
+     ],
+     [
+      "palwar",
+      0.0028889160625811526
+     ],
+     [
+      "woothr",
+      0.002329819387946526
+     ],
+     [
+      "daejun",
+      0.0020929921731059047
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c02369",
+   "windows": 16,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9719855047493504
+     ],
+     [
+      "Charadriiformes",
+      0.009752234848444827
+     ],
+     [
+      "Pelecaniformes",
+      0.0014857369451557916
+     ],
+     [
+      "Cuculiformes",
+      0.0005320029152351684
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9590363447231796
+     ],
+     [
+      "Passerellidae",
+      0.006934417265719863
+     ],
+     [
+      "Scolopacidae",
+      0.006128905635787909
+     ],
+     [
+      "Cardinalidae",
+      0.0037381019602212634
+     ],
+     [
+      "Ardeidae",
+      0.0015542933418721298
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.9461160358019253
+     ],
+     [
+      "SBUF",
+      0.0029360159841514046
+     ],
+     [
+      "HSSP",
+      0.0025514644932780853
+     ],
+     [
+      "DBUP",
+      0.0024478850553671717
+     ],
+     [
+      "ZEEP",
+      0.0021665593213501515
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8839134512303738
+     ],
+     [
+      "veery",
+      0.0034986407706846744
+     ],
+     [
+      "ovenbi1",
+      0.0032832301929464546
+     ],
+     [
+      "palwar",
+      0.002860323258618753
+     ],
+     [
+      "woothr",
+      0.002185332710707944
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 0.4,
+     "end_sec": 1.8,
+     "order": "Passeriformes",
+     "prob_order": 0.9004551768302917,
+     "family": null,
+     "prob_family": null,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Passeriformes",
+     "prob": 0.9004551768302917
+    },
+    {
+     "start_sec": 0.6000000000000001,
+     "end_sec": 2.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9710938930511475,
+     "family": "Turdidae",
+     "prob_family": 0.9532210230827332,
+     "group": "THSH",
+     "prob_group": 0.9352187514305115,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "THSH",
+     "prob": 0.9352187514305115
+    },
+    {
+     "start_sec": 1.8,
+     "end_sec": 3.6,
+     "order": "Passeriformes",
+     "prob_order": 0.9719854593276978,
+     "family": "Turdidae",
+     "prob_family": 0.9590364098548889,
+     "group": "THSH",
+     "prob_group": 0.9461160898208618,
+     "species": "swathr",
+     "prob_species": 0.8839133381843567,
+     "predicted_category": "swathr",
+     "prob": 0.8839133381843567
+    }
+   ]
+  },
+  {
+   "id": "unit01_c02376",
+   "windows": 11,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9721255956704247
+     ],
+     [
+      "Charadriiformes",
+      0.007122516209603151
+     ],
+     [
+      "Pelecaniformes",
+      0.0015001240522348593
+     ],
+     [
+      "Cuculiformes",
+      0.0005312776148070065
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.9595984668943696
+     ],
+     [
+      "Passerellidae",
+      0.012806212490434248
+     ],
+     [
+      "Scolopacidae",
+      0.004590061930889203
+     ],
+     [
+      "Cardinalidae",
+      0.002974108829933003
+     ],
+     [
+      "Ardeidae",
+      0.0015682693329041877
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.9469258851845531
+     ],
+     [
+      "GCBI",
+      0.005916827047294773
+     ],
+     [
+      "SBUF",
+      0.0029227306913878846
+     ],
+     [
+      "HSSP",
+      0.002604752883065984
+     ],
+     [
+      "DBUP",
+      0.002593094847348182
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.8853240004418793
+     ],
+     [
+      "gycthr",
+      0.003311448667552621
+     ],
+     [
+      "ovenbi1",
+      0.00328989423365559
+     ],
+     [
+      "palwar",
+      0.002843693107167825
+     ],
+     [
+      "woothr",
+      0.00242988956195785
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 1.0,
+     "end_sec": 3.0,
+     "order": "Passeriformes",
+     "prob_order": 0.9721255898475647,
+     "family": "Turdidae",
+     "prob_family": 0.9595984220504761,
+     "group": "THSH",
+     "prob_group": 0.9469258785247803,
+     "species": "swathr",
+     "prob_species": 0.8853239417076111,
+     "predicted_category": "swathr",
+     "prob": 0.8853239417076111
+    }
+   ]
+  },
+  {
+   "id": "unit01_c02404",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9480433957839861
+     ],
+     [
+      "Charadriiformes",
+      0.006363456190018918
+     ],
+     [
+      "Pelecaniformes",
+      0.0014849681793977021
+     ],
+     [
+      "Cuculiformes",
+      0.0005321307775385225
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.7828000169857329
+     ],
+     [
+      "Passerellidae",
+      0.007030058979778115
+     ],
+     [
+      "Scolopacidae",
+      0.004460317365097287
+     ],
+     [
+      "Cardinalidae",
+      0.0031010450533251813
+     ],
+     [
+      "Ardeidae",
+      0.0015545054331123807
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.5456287861878083
+     ],
+     [
+      "SBUF",
+      0.002612829516651073
+     ],
+     [
+      "HSSP",
+      0.002545709495789898
+     ],
+     [
+      "DBUP",
+      0.0024162771694631376
+     ],
+     [
+      "BZWA",
+      0.0018949064255208042
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.06909399142547298
+     ],
+     [
+      "ovenbi1",
+      0.003129974596562452
+     ],
+     [
+      "palwar",
+      0.002789488208527306
+     ],
+     [
+      "woothr",
+      0.00235278918727137
+     ],
+     [
+      "daejun",
+      0.0020415921492596195
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_c02540",
+   "windows": 8,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.13286582487741697
+     ],
+     [
+      "Charadriiformes",
+      0.006587854716557783
+     ],
+     [
+      "Pelecaniformes",
+      0.0015016765806067374
+     ],
+     [
+      "Cuculiformes",
+      0.0005386501582928787
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.025166080027673687
+     ],
+     [
+      "Passerellidae",
+      0.008827633866559598
+     ],
+     [
+      "Scolopacidae",
+      0.00459711974623804
+     ],
+     [
+      "Cardinalidae",
+      0.0029355524046691017
+     ],
+     [
+      "Ardeidae",
+      0.001567908493910547
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.01512338532262407
+     ],
+     [
+      "SBUF",
+      0.002823540077369878
+     ],
+     [
+      "DBUP",
+      0.0025852450169070746
+     ],
+     [
+      "HSSP",
+      0.0025690736033577963
+     ],
+     [
+      "BZWA",
+      0.002003893760671052
+     ]
+    ],
+    "species": [
+     [
+      "swathr",
+      0.003331225586151376
+     ],
+     [
+      "ovenbi1",
+      0.003084809218731981
+     ],
+     [
+      "palwar",
+      0.002812129431458812
+     ],
+     [
+      "woothr",
+      0.0021140362551850364
+     ],
+     [
+      "daejun",
+      0.0020564357987826716
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_00129",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.18090746451558873
+     ],
+     [
+      "Charadriiformes",
+      0.00633031952756644
+     ],
+     [
+      "Pelecaniformes",
+      0.0014839304104039815
+     ],
+     [
+      "Cuculiformes",
+      0.0005314709458685931
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.018461072125098246
+     ],
+     [
+      "Passerellidae",
+      0.007323507958762589
+     ],
+     [
+      "Turdidae",
+      0.00678038868280947
+     ],
+     [
+      "Scolopacidae",
+      0.004455455975091143
+     ],
+     [
+      "Cardinalidae",
+      0.0028892638335290015
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.01171837013705092
+     ],
+     [
+      "THSH",
+      0.004531427348775527
+     ],
+     [
+      "SBUF",
+      0.0027739234353035243
+     ],
+     [
+      "HSSP",
+      0.002539746131075636
+     ],
+     [
+      "BZWA",
+      0.002508049418344066
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030507480112842594
+     ],
+     [
+      "palwar",
+      0.0028025802818767596
+     ],
+     [
+      "swathr",
+      0.00209200071180388
+     ],
+     [
+      "daejun",
+      0.0020436607127748475
+     ],
+     [
+      "vesspa",
+      0.001991334580094492
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_00387",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.009545035660074676
+     ],
+     [
+      "Charadriiformes",
+      0.006172507854706534
+     ],
+     [
+      "Pelecaniformes",
+      0.0014838332742698878
+     ],
+     [
+      "Cuculiformes",
+      0.0005315473672011977
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.006901567383922293
+     ],
+     [
+      "Scolopacidae",
+      0.004416109942881365
+     ],
+     [
+      "Turdidae",
+      0.003951434649884147
+     ],
+     [
+      "Cardinalidae",
+      0.0028004114488317197
+     ],
+     [
+      "Ardeidae",
+      0.001553957190717287
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.003167566888827295
+     ],
+     [
+      "THSH",
+      0.003018096460613334
+     ],
+     [
+      "DBUP",
+      0.0026648844261696397
+     ],
+     [
+      "HSSP",
+      0.0025358647478540986
+     ],
+     [
+      "BZWA",
+      0.0022115234307371755
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.003082967473171044
+     ],
+     [
+      "palwar",
+      0.002792999030712983
+     ],
+     [
+      "daejun",
+      0.002037475046165561
+     ],
+     [
+      "vesspa",
+      0.001990514215284684
+     ],
+     [
+      "woothr",
+      0.0018795078938649826
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_00793",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.023993502530572638
+     ],
+     [
+      "Charadriiformes",
+      0.00678504948690516
+     ],
+     [
+      "Pelecaniformes",
+      0.0014841375975822163
+     ],
+     [
+      "Cuculiformes",
+      0.0005321861907673357
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.007482627930972078
+     ],
+     [
+      "Turdidae",
+      0.005874763823106701
+     ],
+     [
+      "Scolopacidae",
+      0.004482759814200871
+     ],
+     [
+      "Cardinalidae",
+      0.0028099127819061487
+     ],
+     [
+      "Ardeidae",
+      0.0015531173655896934
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.004057532866466114
+     ],
+     [
+      "SBUF",
+      0.0027666838545861248
+     ],
+     [
+      "HSSP",
+      0.0025383937740803978
+     ],
+     [
+      "DBUP",
+      0.0024086959697680555
+     ],
+     [
+      "BZWA",
+      0.0019275987371533865
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030459573110165534
+     ],
+     [
+      "palwar",
+      0.002772563822698903
+     ],
+     [
+      "daejun",
+      0.0020436003772221793
+     ],
+     [
+      "vesspa",
+      0.0019902197459738414
+     ],
+     [
+      "woothr",
+      0.0019028333181042836
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_01459",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.01938629677549834
+     ],
+     [
+      "Charadriiformes",
+      0.006244921437801464
+     ],
+     [
+      "Pelecaniformes",
+      0.001481796235468757
+     ],
+     [
+      "Cuculiformes",
+      0.000530934845850641
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.007003539395322535
+     ],
+     [
+      "Turdidae",
+      0.005162940331972097
+     ],
+     [
+      "Scolopacidae",
+      0.004420720125700615
+     ],
+     [
+      "Cardinalidae",
+      0.0028353667041450064
+     ],
+     [
+      "Ardeidae",
+      0.0015513316874082527
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.003681428878120166
+     ],
+     [
+      "SBUF",
+      0.0029909248176919517
+     ],
+     [
+      "HSSP",
+      0.0025420743519408095
+     ],
+     [
+      "DBUP",
+      0.0024910074195527818
+     ],
+     [
+      "BZWA",
+      0.0019579875481727724
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0031048227981084336
+     ],
+     [
+      "palwar",
+      0.0027911940239807413
+     ],
+     [
+      "daejun",
+      0.0020423948331917455
+     ],
+     [
+      "vesspa",
+      0.0019919999534204406
+     ],
+     [
+      "woothr",
+      0.0019144559766098098
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_02095",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.02055943876217712
+     ],
+     [
+      "Charadriiformes",
+      0.006369470860187796
+     ],
+     [
+      "Pelecaniformes",
+      0.0014842023658055274
+     ],
+     [
+      "Cuculiformes",
+      0.0005328581388191908
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.00713240463076311
+     ],
+     [
+      "Turdidae",
+      0.005974688255058022
+     ],
+     [
+      "Scolopacidae",
+      0.004481196379559802
+     ],
+     [
+      "Cardinalidae",
+      0.002844351621664069
+     ],
+     [
+      "Ardeidae",
+      0.0015533927643344558
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.004149635668975729
+     ],
+     [
+      "SBUF",
+      0.002563703792822436
+     ],
+     [
+      "HSSP",
+      0.002541169025315101
+     ],
+     [
+      "DBUP",
+      0.0023493254601946964
+     ],
+     [
+      "BZWA",
+      0.0019443662589984324
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030281652609620044
+     ],
+     [
+      "palwar",
+      0.0027841141259072858
+     ],
+     [
+      "swathr",
+      0.0020529467816270937
+     ],
+     [
+      "daejun",
+      0.0020439344039963037
+     ],
+     [
+      "vesspa",
+      0.0019925210817935113
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_02210",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Charadriiformes",
+      0.006519876231612923
+     ],
+     [
+      "Passeriformes",
+      0.005407987912629936
+     ],
+     [
+      "Pelecaniformes",
+      0.001486043450499553
+     ],
+     [
+      "Cuculiformes",
+      0.0005336662770536577
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.008790682620655505
+     ],
+     [
+      "Scolopacidae",
+      0.004502261356567244
+     ],
+     [
+      "Turdidae",
+      0.0038309815378499133
+     ],
+     [
+      "Cardinalidae",
+      0.002790846923570512
+     ],
+     [
+      "Ardeidae",
+      0.00155503260294785
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.0029472699287189192
+     ],
+     [
+      "SBUF",
+      0.002751872191571289
+     ],
+     [
+      "DBUP",
+      0.002648420647399655
+     ],
+     [
+      "HSSP",
+      0.0025977106114487736
+     ],
+     [
+      "BZWA",
+      0.0019073350616129908
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030336747163097876
+     ],
+     [
+      "palwar",
+      0.002790201711830415
+     ],
+     [
+      "daejun",
+      0.002054392704546633
+     ],
+     [
+      "vesspa",
+      0.001998181178190218
+     ],
+     [
+      "woothr",
+      0.0018828601339673148
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_03110",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.009289188892526046
+     ],
+     [
+      "Charadriiformes",
+      0.0063276638529633925
+     ],
+     [
+      "Pelecaniformes",
+      0.001493746737245048
+     ],
+     [
+      "Cuculiformes",
+      0.0005359714994074198
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.0072605816911632155
+     ],
+     [
+      "Scolopacidae",
+      0.004527438807114963
+     ],
+     [
+      "Turdidae",
+      0.004362245603137969
+     ],
+     [
+      "Cardinalidae",
+      0.0028030801354438565
+     ],
+     [
+      "Ardeidae",
+      0.0015617364132615205
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.0032664436614619464
+     ],
+     [
+      "SBUF",
+      0.002778924873860169
+     ],
+     [
+      "HSSP",
+      0.0025456403580310636
+     ],
+     [
+      "DBUP",
+      0.002464278044895668
+     ],
+     [
+      "BZWA",
+      0.001964499164355023
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0030262228718815074
+     ],
+     [
+      "palwar",
+      0.002784051185824293
+     ],
+     [
+      "daejun",
+      0.0020427060490055184
+     ],
+     [
+      "vesspa",
+      0.001991485780413652
+     ],
+     [
+      "woothr",
+      0.0018927893135301714
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_03675",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.11637235018770722
+     ],
+     [
+      "Charadriiformes",
+      0.006246495080534472
+     ],
+     [
+      "Pelecaniformes",
+      0.0014839049698756512
+     ],
+     [
+      "Cuculiformes",
+      0.0005322854277102063
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.12706817279091256
+     ],
+     [
+      "Parulidae",
+      0.010187364827352337
+     ],
+     [
+      "Scolopacidae",
+      0.004470755298016964
+     ],
+     [
+      "Turdidae",
+      0.0039196962740902785
+     ],
+     [
+      "Cardinalidae",
+      0.0029057554931122
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.005781730352599722
+     ],
+     [
+      "HSSP",
+      0.003619392561315358
+     ],
+     [
+      "SFHS",
+      0.003160616732456262
+     ],
+     [
+      "SBUF",
+      0.0030903762485767886
+     ],
+     [
+      "THSH",
+      0.0029913463831198555
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0031568152409943446
+     ],
+     [
+      "palwar",
+      0.002841611089719033
+     ],
+     [
+      "whtspa",
+      0.0028401810305015212
+     ],
+     [
+      "daejun",
+      0.002138861151492245
+     ],
+     [
+      "vesspa",
+      0.0020461896059645866
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_03915",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.015886633066029995
+     ],
+     [
+      "Charadriiformes",
+      0.00622006032672286
+     ],
+     [
+      "Pelecaniformes",
+      0.00148477256808921
+     ],
+     [
+      "Cuculiformes",
+      0.0005321416292243739
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.006876739843834096
+     ],
+     [
+      "Scolopacidae",
+      0.004453082898477915
+     ],
+     [
+      "Turdidae",
+      0.004238321979173778
+     ],
+     [
+      "Cardinalidae",
+      0.002803291146245818
+     ],
+     [
+      "Ardeidae",
+      0.0015538857654458906
+     ]
+    ],
+    "group": [
+     [
+      "THSH",
+      0.0031971080807209657
+     ],
+     [
+      "SBUF",
+      0.003046490143884054
+     ],
+     [
+      "DBUP",
+      0.002700187295458231
+     ],
+     [
+      "HSSP",
+      0.002543829059810794
+     ],
+     [
+      "ZEEP",
+      0.0021410324550193197
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.0031371616751926304
+     ],
+     [
+      "palwar",
+      0.002794630071938449
+     ],
+     [
+      "daejun",
+      0.0020418495500195495
+     ],
+     [
+      "vesspa",
+      0.0019937111067505823
+     ],
+     [
+      "woothr",
+      0.001901505398911077
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "unit01_05671",
+   "windows": 6,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.008776811337107556
+     ],
+     [
+      "Charadriiformes",
+      0.006373350133585359
+     ],
+     [
+      "Pelecaniformes",
+      0.0014846765640577665
+     ],
+     [
+      "Cuculiformes",
+      0.0005323210704649707
+     ]
+    ],
+    "family": [
+     [
+      "Passerellidae",
+      0.007262854677122462
+     ],
+     [
+      "Scolopacidae",
+      0.0045373767043954604
+     ],
+     [
+      "Turdidae",
+      0.0037177681080292086
+     ],
+     [
+      "Cardinalidae",
+      0.0027991695456419685
+     ],
+     [
+      "Ardeidae",
+      0.0015542869272948902
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.003387549921112634
+     ],
+     [
+      "THSH",
+      0.00286659955071901
+     ],
+     [
+      "DBUP",
+      0.002633663624873259
+     ],
+     [
+      "HSSP",
+      0.002558320666964638
+     ],
+     [
+      "BZWA",
+      0.002086865636947666
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.003107402132168002
+     ],
+     [
+      "palwar",
+      0.002793824002266673
+     ],
+     [
+      "daejun",
+      0.002048120499515485
+     ],
+     [
+      "vesspa",
+      0.001995610949119947
+     ],
+     [
+      "woothr",
+      0.0018854878035465994
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "norcar",
+   "windows": 119,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.8927433038227375
+     ],
+     [
+      "Pelecaniformes",
+      0.5351631439251854
+     ],
+     [
+      "Charadriiformes",
+      0.017018215948593773
+     ],
+     [
+      "Cuculiformes",
+      0.0005998432241147626
+     ]
+    ],
+    "family": [
+     [
+      "Ardeidae",
+      0.6977447868527284
+     ],
+     [
+      "Parulidae",
+      0.6465415962752495
+     ],
+     [
+      "Passerellidae",
+      0.08657378933571028
+     ],
+     [
+      "Turdidae",
+      0.007287141763690404
+     ],
+     [
+      "Scolopacidae",
+      0.00534941501372681
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.7317139597658918
+     ],
+     [
+      "SBUF",
+      0.20107007338019495
+     ],
+     [
+      "DBUP",
+      0.02978248623848209
+     ],
+     [
+      "THSH",
+      0.00495315268566442
+     ],
+     [
+      "SFHS",
+      0.004449760583110577
+     ]
+    ],
+    "species": [
+     [
+      "ovenbi1",
+      0.006275949837164259
+     ],
+     [
+      "whtspa",
+      0.0037079686258808665
+     ],
+     [
+      "btbwar",
+      0.003631953289303486
+     ],
+     [
+      "palwar",
+      0.0030947334732900405
+     ],
+     [
+      "vesspa",
+      0.0024636124134617024
+     ]
+    ]
+   },
+   "detections": []
+  },
+  {
+   "id": "amerob",
+   "windows": 49,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.9684092279066447
+     ],
+     [
+      "Charadriiformes",
+      0.006934448453316394
+     ],
+     [
+      "Pelecaniformes",
+      0.001528724948034857
+     ],
+     [
+      "Cuculiformes",
+      0.0005406560735509338
+     ]
+    ],
+    "family": [
+     [
+      "Turdidae",
+      0.8491016291478252
+     ],
+     [
+      "Parulidae",
+      0.6265362326027345
+     ],
+     [
+      "Passerellidae",
+      0.014191269514837344
+     ],
+     [
+      "Scolopacidae",
+      0.004639015967434878
+     ],
+     [
+      "Cardinalidae",
+      0.003094107035350671
+     ]
+    ],
+    "group": [
+     [
+      "ZEEP",
+      0.018100699485460465
+     ],
+     [
+      "BZWA",
+      0.016800657077523463
+     ],
+     [
+      "DBUP",
+      0.006278293082098584
+     ],
+     [
+      "SBUF",
+      0.006153028357807037
+     ],
+     [
+      "THSH",
+      0.003680682965609208
+     ]
+    ],
+    "species": [
+     [
+      "amerob",
+      0.32810944188711805
+     ],
+     [
+      "ovenbi1",
+      0.003856781381410569
+     ],
+     [
+      "bawwar",
+      0.0032665680991418537
+     ],
+     [
+      "camwar",
+      0.0031092278440667705
+     ],
+     [
+      "palwar",
+      0.0030611184095496726
+     ]
+    ]
+   },
+   "detections": [
+    {
+     "start_sec": 8.4,
+     "end_sec": 10.200000000000001,
+     "order": "Passeriformes",
+     "prob_order": 0.9684092402458191,
+     "family": null,
+     "prob_family": null,
+     "group": null,
+     "prob_group": null,
+     "species": null,
+     "prob_species": null,
+     "predicted_category": "Passeriformes",
+     "prob": 0.9684092402458191
+    }
+   ]
+  },
+  {
+   "id": "swathr",
+   "windows": 52,
+   "scores": {
+    "order": [
+     [
+      "Passeriformes",
+      0.6598677636070117
+     ],
+     [
+      "Charadriiformes",
+      0.021962058129491712
+     ],
+     [
+      "Pelecaniformes",
+      0.0033434707886706334
+     ],
+     [
+      "Cuculiformes",
+      0.0005484348164988378
+     ]
+    ],
+    "family": [
+     [
+      "Parulidae",
+      0.49927016824725257
+     ],
+     [
+      "Passerellidae",
+      0.03065766049067052
+     ],
+     [
+      "Scolopacidae",
+      0.014142827072136524
+     ],
+     [
+      "Turdidae",
+      0.005143764594761092
+     ],
+     [
+      "Cardinalidae",
+      0.0036692032272830663
+     ]
+    ],
+    "group": [
+     [
+      "SBUF",
+      0.021995596334172255
+     ],
+     [
+      "ZEEP",
+      0.013424527423490405
+     ],
+     [
+      "DBUP",
+      0.006212251776531051
+     ],
+     [
+      "HSSP",
+      0.004348630683854917
+     ],
+     [
+      "THSH",
+      0.0036901949283339192
+     ]
+    ],
+    "species": [
+     [
+      "amered",
+      0.003976053531452251
+     ],
+     [
+      "ovenbi1",
+      0.003805871105862935
+     ],
+     [
+      "palwar",
+      0.003183580550012591
+     ],
+     [
+      "camwar",
+      0.002230176531296833
+     ],
+     [
+      "daejun",
+      0.002224305264232678
+     ]
+    ]
+   },
+   "detections": []
+  }
+ ]
+}

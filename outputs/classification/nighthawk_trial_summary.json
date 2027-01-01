@@ -1,0 +1,14 @@
+{
+  "decision_level_counts": {
+    "background: none": 10,
+    "candidate: family": 4,
+    "candidate: group": 8,
+    "candidate: none": 11,
+    "candidate: order": 1,
+    "candidate: species": 6
+  },
+  "with_annotated_call": 23,
+  "with_annotated_call_and_a_decision": 17,
+  "seconds_all_clips_and_birds": 47.29048269998748,
+  "windows_trial_clips": 304
+}

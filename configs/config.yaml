@@ -92,3 +92,59 @@ threshold_sweep:  # Phase 5b, validation blocks only
   merge_gaps_seconds: [-0.5, 0.0, 0.5]  # -0.5 joins only consecutive windows; 0 also joins touching ones
   min_windows: [1, 2, 3]  # intervals with fewer windows are dropped
   bootstrap_repeats: 1000  # resamples of the validation blocks
+
+classifier:  # Phase 6: species predictions are tentative and have no accuracy figure on BirdVox
+  repository: DBD-research-group/AST-BirdSet-XCL
+  revision: 0424378a3439af32af24f9a208f015b9e3f3bcb5
+  weights_sha256: 154a1545e81202a4052970db3ba46dc17dfcea2adaadb422f1f2277448a33f8f
+  # Copied from the BirdSet repository at commit 86a0777cae76f26d278391e63a6ae4da1bdec772.
+  preprocessing_version: birdset-86a0777-v1
+  sample_rate: 32000
+  window_seconds: 5.0
+  n_fft: 1024
+  hop_length: 320
+  n_mels: 128
+  amin: 1.0e-10
+  top_db: 80.0
+  frames: 1024
+  padding_db: -80.0
+  mean: -4.268
+  std: 4.569
+  top_k: 5
+  batch_size: 4
+
+classify_all:  # Phase 6b
+  uncertain_below: 0.1  # heuristic from phase 6a: highest background score was 0.028; not a probability
+  save_every: 25  # candidates per saved part, so an interrupted run can resume
+
+regional:  # Phase 6b regional view; source approved by the user
+  species_file: ebird_US-NY-109__1900_2026_1_12_barchart.txt  # in data/raw; eBird bar chart, Tompkins County
+  taxonomy: .venv-nighthawk/env/Lib/site-packages/nighthawk/taxonomy/ebird_taxonomy.csv  # names to codes
+  month: 9
+  min_frequency: 0.001  # share of September checklists reporting the species
+  older_names:  # eBird has split or renamed these since the taxonomy file; matched to the earlier name
+    American Herring Gull: Herring Gull
+    Northern House Wren: House Wren
+    Eastern Warbling Vireo: Warbling Vireo
+    Northern Yellow Warbler: Yellow Warbler
+    Eastern Marsh Wren: Marsh Wren
+    Black-crowned Night Heron: Black-crowned Night-Heron
+
+classifier_trial:  # Phase 6a
+  known_birds:  # Wikimedia Commons, CC BY-SA 3.0, recordist Jonathon Jongsma; in data/raw/known_birds
+    - {file: norcar_XC112830.mp3, label: norcar, sha1: e18c2ed1635d7fb3313c08de5bc352814d389adc}
+    - {file: amerob_XC112597.ogg, label: amerob, sha1: 158c91691b796c86511301cfac5d36bbcc7ea1cd}
+    - {file: swathr_XC142660.mp3, label: swathr, sha1: 3e85c0974168d5dc738112f1b9b8308f5f2d6616}
+  candidates: 30
+  background_clips: 10
+  time_groups: 5  # both samples are spread over this many parts of the night
+  background_min_distance_seconds: 3.0  # from any annotated call or candidate, so the 5 s window holds none
+
+nighthawk:  # flight-call classifier, run in its own Python 3.10 environment
+  python: .venv-nighthawk/env/Scripts/python.exe
+  version: 0.3.1
+  margin_seconds: 0.5  # audio kept on each side of a candidate
+  # The authors' default settings
+  hop_percent: 20
+  threshold_percent: 80
+  ap_mask: 0.7  # classes scoring below this in the authors' own test are never predicted

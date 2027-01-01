@@ -1,0 +1,4 @@
+split,blocks,annotated_calls,positive_clips,background_clips,call_share
+train,41,2050,2048,2048,0.7006151742993848
+val,14,445,440,440,0.15208475734791524
+test,11,431,430,430,0.14730006835269993

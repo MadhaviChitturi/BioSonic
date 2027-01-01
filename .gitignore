@@ -1,0 +1,33 @@
+# Environment
+.venv/
+
+# Data and earlier Colab work
+/data/
+/legacy/
+
+# Audio
+*.flac
+*.wav
+*.mp3
+*.ogg
+
+# Arrays and model weights
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+
+# Caches and temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+*.tmp
+*.log
+
+# Small CSVs and plots in outputs/ are deliberately not ignored.

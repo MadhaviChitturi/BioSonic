@@ -1,0 +1,63 @@
+{
+  "checks": {
+    "md5 BirdVox-full-night_flac-audio_unit01.flac": true,
+    "md5 BirdVox-full-night_csv-annotations_unit01.csv": true,
+    "md5 BirdVox-full-night_utc-start-times.csv": true,
+    "md5 BirdVox-full-night_gps-coordinates.csv": true,
+    "md5 README.md": true,
+    "sample rate matches config": true,
+    "mono": true,
+    "no missing values": true,
+    "no duplicate rows": true,
+    "times inside recording": true,
+    "frequencies inside audio band": true
+  },
+  "sample_rate": 24000,
+  "channels": 1,
+  "subtype": "PCM_16",
+  "duration_seconds": 39285.097,
+  "annotation_count": 2926,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_times": 0,
+  "times_out_of_range": 0,
+  "times_in_order": true,
+  "first_call_seconds": 445.497,
+  "last_call_seconds": 39273.55,
+  "config": {
+    "seed": 42,
+    "paths": {
+      "audio": "~/Downloads/BirdVox-full-night_flac-audio_unit01.flac",
+      "annotations": "data/raw/BirdVox-full-night_csv-annotations_unit01.csv",
+      "raw_dir": "data/raw",
+      "processed_dir": "data/processed",
+      "models_dir": "models",
+      "outputs_dir": "outputs"
+    },
+    "audio": {
+      "sample_rate": 24000,
+      "mono": true,
+      "clip_seconds": 1.0
+    },
+    "features": {
+      "n_mels": 128,
+      "n_fft": 1024,
+      "hop_length": 256
+    },
+    "inference": {
+      "hop_seconds": 0.5,
+      "threshold": 0.5
+    },
+    "exploration": {
+      "activity_bin_seconds": 600,
+      "examples_per_type": 6,
+      "example_seconds": 1.0,
+      "background_min_distance_seconds": 2.0,
+      "level_chunk_seconds": 60.0,
+      "same_frequency_hz": 50,
+      "max_interval_seconds": 900,
+      "null_repeats": 200,
+      "pop_max_delay_seconds": 65
+    }
+  }
+}

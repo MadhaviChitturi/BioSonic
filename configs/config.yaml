@@ -1,0 +1,58 @@
+# All project settings. Relative paths start at the project root; "~" is the user's home folder.
+
+seed: 42
+
+paths:
+  audio: ~/Downloads/BirdVox-full-night_flac-audio_unit01.flac
+  annotations: data/raw/BirdVox-full-night_csv-annotations_unit01.csv
+  raw_dir: data/raw
+  processed_dir: data/processed
+  models_dir: models
+  outputs_dir: outputs
+
+audio:
+  sample_rate: 24000  # Hz
+  mono: true
+  clip_seconds: 1.0
+
+features:
+  n_mels: 128
+  n_fft: 1024
+  hop_length: 256  # samples
+  mel_power: 1  # magnitude, as in librosa's PCEN example
+  # PCEN: librosa's documented defaults, written out so a librosa update cannot change them.
+  # The smoother starts from each band's mean level in the clip, not librosa's default start.
+  pcen:
+    input_scale: 2147483648  # 2**31, recommended by librosa for float audio in [-1, 1)
+    gain: 0.98
+    bias: 2.0
+    power: 0.5
+    time_constant: 0.4  # seconds
+    eps: 1.0e-6
+
+clips:
+  background_min_distance_seconds: 2.0  # from every annotated call
+  background_ratio: 1.0  # background clips per positive clip, applied within each split
+
+split:
+  block_seconds: 600
+  boundary_guard_seconds: 2.0  # clips this close to a block of another split are dropped
+  shares: {train: 0.70, val: 0.15, test: 0.15}  # target shares of annotated calls
+  max_block_share: 0.5  # no block may hold more than this share of the val or test calls
+  candidates: 20000  # random assignments compared
+
+inference:
+  hop_seconds: 0.5
+  threshold: 0.5  # initial value; reviewed in Phase 5b
+
+exploration:
+  activity_bin_seconds: 600
+  examples_per_type: 6
+  example_seconds: 1.0
+  background_min_distance_seconds: 2.0
+  level_chunk_seconds: 60.0
+  # Alarm search: calls count as "same frequency" within this tolerance.
+  same_frequency_hz: 50
+  max_interval_seconds: 900
+  null_repeats: 200
+  pop_max_delay_seconds: 65

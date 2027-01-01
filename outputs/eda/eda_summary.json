@@ -1,0 +1,33 @@
+{
+  "calls": 2926,
+  "calls_after_hour_10": 1162,
+  "gaps_under_1s": 687,
+  "median_gap_seconds": 3.470999999999549,
+  "median_frequency_hz": 4518.0,
+  "calls_below_2khz": 4,
+  "calls_2_to_5khz": 1725,
+  "calls_5khz_and_above": 1197,
+  "pop_check": {
+    "score_at_30s": 1.1540423538468652,
+    "highest_score": 5.521308606465989,
+    "highest_score_delay_seconds": 6.5,
+    "score_at_30s_with_added_weak_pops": 40.649480420686
+  },
+  "largest_excess_pairs_in_shuffles": 29.595,
+  "example_call_seconds": [
+    2205.317,
+    12061.893,
+    13735.285,
+    24542.924,
+    31550.542,
+    38527.723
+  ],
+  "example_background_seconds": [
+    2873.99053307138,
+    12169.39016163283,
+    13711.81101160353,
+    26030.28901617774,
+    27028.70272884142,
+    35164.99175856018
+  ]
+}

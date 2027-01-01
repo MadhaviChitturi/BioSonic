@@ -1,0 +1,28 @@
+{
+  "annotated_calls": 2926,
+  "positives_skipped_outside_recording": 0,
+  "positives_skipped_near_split_boundary": 8,
+  "background_wanted": 2918,
+  "background_made": 2918,
+  "blocks_short_of_background": [
+    {
+      "block": 63,
+      "wanted": 387,
+      "available": 77
+    },
+    {
+      "block": 64,
+      "wanted": 458,
+      "available": 139
+    }
+  ],
+  "feature_shape": [
+    5836,
+    128,
+    94
+  ],
+  "feature_range": [
+    0.007321357261389494,
+    3.8390815258026123
+  ]
+}

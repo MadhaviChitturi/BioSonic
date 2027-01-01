@@ -1,0 +1,22 @@
+classifier:
+  amin: 1.0e-10
+  batch_size: 4
+  frames: 1024
+  hop_length: 320
+  mean: -4.268
+  n_fft: 1024
+  n_mels: 128
+  padding_db: -80.0
+  preprocessing_version: birdset-86a0777-v1
+  repository: DBD-research-group/AST-BirdSet-XCL
+  revision: 0424378a3439af32af24f9a208f015b9e3f3bcb5
+  sample_rate: 32000
+  std: 4.569
+  top_db: 80.0
+  top_k: 5
+  weights_sha256: 154a1545e81202a4052970db3ba46dc17dfcea2adaadb422f1f2277448a33f8f
+  window_seconds: 5.0
+taxonomy:
+  file: eBird_Taxonomy_v2026-october-2026.csv
+  older_copy: .venv-nighthawk/env/Lib/site-packages/nighthawk/taxonomy/ebird_taxonomy.csv
+  version: eBird v2026 (October 2026)

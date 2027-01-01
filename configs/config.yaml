@@ -130,6 +130,11 @@ regional:  # Phase 6b regional view; source approved by the user
     Eastern Marsh Wren: Marsh Wren
     Black-crowned Night Heron: Black-crowned Night-Heron
 
+taxonomy:  # Phase 7
+  file: eBird_Taxonomy_v2026-october-2026.csv  # in data/raw; official file from the Cornell Lab, downloaded by the user
+  version: eBird v2026 (October 2026)
+  older_copy: .venv-nighthawk/env/Lib/site-packages/nighthawk/taxonomy/ebird_taxonomy.csv  # only to follow codes that have gone
+
 classifier_trial:  # Phase 6a
   known_birds:  # Wikimedia Commons, CC BY-SA 3.0, recordist Jonathon Jongsma; in data/raw/known_birds
     - {file: norcar_XC112830.mp3, label: norcar, sha1: e18c2ed1635d7fb3313c08de5bc352814d389adc}

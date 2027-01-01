@@ -1,0 +1,22 @@
+{
+  "model_classes": 9736,
+  "taxonomy_version": "eBird v2026 (October 2026)",
+  "status": {
+    "mapped": 9609,
+    "changed code": 73,
+    "ambiguous": 47,
+    "unmapped": 7
+  },
+  "unmapped_in_predictions": {
+    "raw": {
+      "as_predicted": {},
+      "in_top_5": {
+        "gretit4": 1
+      }
+    },
+    "regional": {
+      "as_predicted": {},
+      "in_top_5": {}
+    }
+  }
+}

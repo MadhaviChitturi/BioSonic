@@ -56,3 +56,21 @@ exploration:
   max_interval_seconds: 900
   null_repeats: 200
   pop_max_delay_seconds: 65
+
+model:
+  conv_channels: [16, 32, 64, 64]  # one convolution block each
+  pools: [[2, 2], [2, 2], [2, 1], [2, 1]]  # (frequency, time) pooling after each block
+  gru_hidden: 64  # per direction
+  dropout: 0.3
+
+training:
+  epochs: 15
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  overfit_clips: 32
+  overfit_steps: 100
+  max_minutes: 60  # training stops before it starts if the estimate is above this
+
+evaluation:
+  error_examples: 12  # most confident false positives and false negatives plotted

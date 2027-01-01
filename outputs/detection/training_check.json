@@ -1,0 +1,9 @@
+{
+  "parameters": 282610,
+  "overfit_clips": 32,
+  "overfit_steps": 100,
+  "overfit_loss": 0.0012829775223508477,
+  "overfit_accuracy": 1.0,
+  "epoch_seconds": 95.44466639999882,
+  "expected_total_minutes": 23.861166599999706
+}

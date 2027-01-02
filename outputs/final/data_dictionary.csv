@@ -1,0 +1,17 @@
+column,meaning
+candidate_id,Identifier of the merged candidate interval
+start_time_seconds,"Start, in elapsed recording time"
+end_time_seconds,"End, in elapsed recording time"
+duration_seconds,End minus start
+detection_probability,Highest detector window probability in the interval; not calibrated for new audio
+predicted_label,"eBird code predicted by AST among locally expected species (regional view), or ""uncertain"". Unverified"
+scientific_name,Scientific name of the predicted label; empty when uncertain or unmapped
+common_name,Common name of the predicted label; empty when uncertain or unmapped
+classification_confidence,"Highest regional-view score, also when uncertain; not a probability"
+model_version,"Classifier, its revision and preprocessing version"
+review_status,"""unreviewed"", or the answer of one non-expert listener: ""reviewed: bird_call"", ""reviewed: not_bird"" or ""reviewed: unsure"""
+split,"Time block of the peak: train, val or test"
+taxonomy_status,"mapped, changed code, ambiguous, unmapped, or ""not applicable"" when uncertain"
+group,"thrush, warbler, sparrow, other, or ""uncertain""; from the predicted family"
+detector_version,First 8 characters of the detector checkpoint's SHA-256
+review_clip_id,Listening-review clip matched to this candidate by time; empty if none

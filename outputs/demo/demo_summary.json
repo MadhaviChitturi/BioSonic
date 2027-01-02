@@ -1,0 +1,16 @@
+{
+  "start_seconds": 25200,
+  "minutes": 10,
+  "candidates": 42,
+  "annotated_calls": 56,
+  "uncertain": 41,
+  "checks": {
+    "unique candidate IDs": true,
+    "no candidate lost or added": true,
+    "start before end": true,
+    "detection probability within 0 and 1": true,
+    "classification score within 0 and 1": true,
+    "duration equals end minus start": true,
+    "row count matches activity bins": true
+  }
+}

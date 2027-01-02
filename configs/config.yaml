@@ -145,6 +145,13 @@ phenology:  # Phase 8
   compare_thresholds: [0.89, 0.999]  # 0.1 below the chosen 0.99; 0.1 above is over 1, so 0.999 is used
   local_start: "19:31:02"  # estimate: published start corrected by 4 hours, see docs/data_notes.md
 
+integration:  # Phase 9
+  review_match_seconds: 0.5  # the review used an earlier candidate list, so clips are matched by time
+
+demo:  # Phase 9: a short end-to-end run
+  start_seconds: 25200  # a test block with 56 annotated calls
+  minutes: 10
+
 classifier_trial:  # Phase 6a
   known_birds:  # Wikimedia Commons, CC BY-SA 3.0, recordist Jonathon Jongsma; in data/raw/known_birds
     - {file: norcar_XC112830.mp3, label: norcar, sha1: e18c2ed1635d7fb3313c08de5bc352814d389adc}

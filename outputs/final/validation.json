@@ -1,0 +1,24 @@
+{
+  "rows": 2545,
+  "checks": {
+    "unique candidate IDs": true,
+    "no candidate lost or added": true,
+    "start before end": true,
+    "detection probability within 0 and 1": true,
+    "classification score within 0 and 1": true,
+    "duration equals end minus start": true,
+    "row count matches detection summary": true,
+    "row count matches phenology activity_10min.csv": true,
+    "row count matches phenology activity_30min.csv": true,
+    "row count matches phenology activity_5min.csv": true,
+    "row count matches phenology activity_hourly.csv": true
+  },
+  "review_status": {
+    "unreviewed": 2523,
+    "reviewed: bird_call": 15,
+    "reviewed: unsure": 6,
+    "reviewed: not_bird": 1
+  },
+  "reviewed_clips_carried_over": 22,
+  "reviewed_clips_in_total": 60
+}
